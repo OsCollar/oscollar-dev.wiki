@@ -1,16 +1,22 @@
 These may be written in each prim's description
 Multiple variables can be seperated by ~
 ```
-Label~notexture~nocolor~nohide~noshiny
+notexture~nocolor~nohide~noshiny~hidden
 ```
-## System (oc_sys)
+## Any prim
+- leashpoint - makes this the leashpoint (for particle leash)
 - hidden - prim will remain hidden, especially when unhiding the device
+- notexture - used by the Themes extension
+- nocolor - used by the Themes extension
+- nohide - used by the Themes extension
+- noshiny - used by the Themes extension
 
-## Core scripts (oc_auth, oc_dialog, oc_rlvsys, oc_settings, oc_anim)
+## Authorizer (oc_auth)
 - LED - will lit up and glow when communicating
 
-## Themes (oc_themes)
-- notexture
-- nocolor
-- nohide
-- noshiny
+## Dialog (oc_dialog)
+- LED - will lit up and glow when communicating
+
+## RLV (oc_rlvsys)
+- LED - will lit up and glow when communicating
+
