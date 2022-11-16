@@ -10,7 +10,7 @@ notexture~nocolor~nohide~noshiny~hidden
 - nocolor - used by the Themes extension
 - nohide - used by the Themes extension
 - noshiny - used by the Themes extension
-- glow=f - used for restoring the prim when unhiding the collar. f is a float.
+- glow=f - used for restoring the prim when unhiding the collar. f is a float (0.0 - 1.0)
 
 ## Authorizer (oc_auth)
 - LED - including this in the desc will lit the prim up and glow when communicating.
