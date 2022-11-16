@@ -4,19 +4,20 @@ Multiple variables can be seperated by ~
 notexture~nocolor~nohide~noshiny~hidden
 ```
 ## Any prim
-- leashpoint - makes this the leashpoint (for particle leash)
-- hidden - prim will remain hidden, especially when unhiding the device
+- leashpoint - assigns this link as the leashpoint (for particle leash)
+- hidden - prim will always remain hidden, especially when unhiding the device
 - notexture - used by the Themes extension
 - nocolor - used by the Themes extension
 - nohide - used by the Themes extension
 - noshiny - used by the Themes extension
+- glow=f - used for restoring the prim when unhiding the collar. f is a float.
 
 ## Authorizer (oc_auth)
-- LED - will lit up and glow when communicating
+- LED - including this in the desc will lit the prim up and glow when communicating.
 
 ## Dialog (oc_dialog)
-- LED - will lit up and glow when communicating
+- LED - including this in the desc will lit the prim up and glow when communicating.
 
 ## RLV (oc_rlvsys)
-- LED - will lit up and glow when communicating
+- LED - including this in the desc will lit the prim up and glow when communicating.
 
