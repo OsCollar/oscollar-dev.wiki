@@ -1,2 +1,57 @@
-## llTarget, at_target, not_at_target
-In older OpenSim versions, probably before 0.9.1.*, when one script in a linkset sets up a target using llTarget, all other scripts in the linkset containing at_target and not_at_target events would be triggered as well. This is against LL spec, so we workaround by checking if it's our target handle and if not immediately return from those events. Scripts affected: oc_pet, oc_couples, oc_leash
+## Vector not <0,0,0>
+SecondLife: if (vMyVector)  
+OpenSim: if (vMyVector != ZERO_VECTOR)  
+
+## Is a key:
+SecondLife: if ((key)sMyString)  
+OpenSim: if (osIsUUID(sMyString))  
+
+## Key not 00000000-0000-0000-0000-000000000000:
+SecondLife: if (kMyKey)  
+OpenSim: if (kMyKey != NULL_KEY)  
+
+## More than one negate expression:
+SecondLife: if (~Expr1 && ~Expr2)  
+OpenSim: if ((~Expr1) && (~Expr2))  
+
+## Replace a string within a string
+SecondLife: llDumpList2String(llParseStringKeepNulls((sSource = "") + sSource, [sSearch], []), sReplace);  
+OpenSim: [osReplaceString](http://opensimulator.org/wiki/OsReplaceString)(sSource, sSearch, sReplace, -1, 0);  
+
+# List has elements:
+SecondLife: if (lMyList) or if (lMyList!=[])  
+OpenSim: if (llGetListLength(lMyList) > 0)  
+
+# List is empty:
+SecondLife: if (lMyList==[])  
+OpenSim: if (llGetListLength(lMyList) == 0)  
+
+# Don't redeclare variables within scope:
+```
+integer i = 3;
+for ( ; ; ) {
+    integer i = 4; // throws error in OpenSim
+}
+```
+
+# String is not empty:
+SecondLife: if (mystr)  
+OpenSim: if (mystr!="")  
+
+## llTarget, at_target(), not_at_target() (fixed in OpenSim >= 0.9.2.1)
+When used in more than one script in the same object, triggers at_target and not_at_target in all scripts that have such events. LSL wiki states this should be limited to the script where the llMoveToTarget is used in. We work around this by explicitly checking for the handle and setting it to 0 when unused. Affects: oc_leash, oc_pet, oc_couples.
+
+## OSSL functions
+There are some interesting ossl functions but most can't be used in attachments because the threatlevel exceeds the default threatlevel of OpenSim (VeryLow).
+
+## llMinEventDelay(float delay)
+Either works somewhat at times > 0.5 or doesn't work reliably at all. Best to comment out this function.
+
+## llSleep(float delay) (affects XEngine only)
+Will cause a lock on the sim's mainthread, causing lag. Avoid this as much as possible by using the timer instead. 
+
+## Delays
+Generally delays < 0.5 such as used by llSetTimerEvent() are not reliable. Will be improved once YEngine replaces XEngine in OpenSim.
+
+## OSSL functions can throw a permission error, making the script not run (XEngine only)
+When a used OSSL function is not enabled, it can throw a script error and make the script not run. With YEngine we can use try() {} catch() {} and the script keeps running.
