@@ -5,12 +5,13 @@ notexture~nocolor~nohide~noshiny~hidden
 ```
 ## Any prim
 - leashpoint - assigns this link as the leashpoint (for particle leash)
-- hidden - prim will always remain hidden, especially when unhiding the device
+- hidden - prim will always remain hidden, especially when unhiding the device (alias for alpha=100)
 - notexture - used by the Themes extension
 - nocolor - used by the Themes extension
 - nohide - used by the Themes extension
 - noshiny - used by the Themes extension
 - glow=f - used for restoring the prim when unhiding the collar. f is a float (0.0 - 1.0)
+- alpha=i - used for restoring the prim when unhiding the collar. i is an integer (0 - 100) (TBI)
 
 ## Authorizer (oc_auth)
 - LED - including this in the desc will lit the prim up and glow when communicating.
