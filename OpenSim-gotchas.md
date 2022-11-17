@@ -18,15 +18,15 @@ OpenSim: if ((~Expr1) && (~Expr2))
 SecondLife: llDumpList2String(llParseStringKeepNulls((sSource = "") + sSource, [sSearch], []), sReplace);  
 OpenSim: [osReplaceString](http://opensimulator.org/wiki/OsReplaceString)(sSource, sSearch, sReplace, -1, 0);  
 
-# List has elements:
+## List has elements:
 SecondLife: if (lMyList) or if (lMyList!=[])  
 OpenSim: if (llGetListLength(lMyList) > 0)  
 
-# List is empty:
+## List is empty:
 SecondLife: if (lMyList==[])  
 OpenSim: if (llGetListLength(lMyList) == 0)  
 
-# Don't redeclare variables within scope:
+## Don't redeclare variables within scope:
 ```
 integer i = 3;
 for ( ; ; ) {
@@ -34,7 +34,7 @@ for ( ; ; ) {
 }
 ```
 
-# String is not empty:
+## String is not empty:
 SecondLife: if (mystr)  
 OpenSim: if (mystr!="")  
 
