@@ -55,3 +55,6 @@ Generally delays < 0.5 such as used by llSetTimerEvent() are not reliable. Will 
 
 ## OSSL functions can throw a permission error, making the script not run (XEngine only)
 When a used OSSL function is not enabled, it can throw a script error and make the script not run. [With YEngine we can use](http://opensimulator.org/wiki/YEngine) try() {} catch() {} and the script keeps running.
+
+## CHANGED_OWNER never fires (XEngine only)
+Work around that by checking g_kWearer against llGetOwner()
