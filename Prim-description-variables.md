@@ -5,7 +5,7 @@ notexture~nocolor~nohide~noshiny~hidden
 ```
 ## Any prim
 - leashpoint - assigns this link as the leashpoint (for particle leash)
-- hidden - prim will always remain hidden, especially when unhiding the device (alias for alpha=100)
+- hidden - prim will always remain invisible (alias for alpha=100)
 - notexture - used by the Themes extension
 - nocolor - used by the Themes extension
 - nohide - used by the Themes extension
