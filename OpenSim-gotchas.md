@@ -4,7 +4,7 @@ OpenSim: if (vMyVector != ZERO_VECTOR)
 
 ## Is a key:
 SecondLife: if ((key)sMyString)  
-OpenSim: if (osIsUUID(sMyString))  
+OpenSim: if ([osIsUUID](http://opensimulator.org/wiki/OsIsUUID)(sMyString))  
 
 ## Key not 00000000-0000-0000-0000-000000000000:
 SecondLife: if (kMyKey)  
@@ -54,4 +54,4 @@ Will cause a lock on the sim's mainthread, causing lag. Avoid this as much as po
 Generally delays < 0.5 such as used by llSetTimerEvent() are not reliable. Will be improved once YEngine replaces XEngine in OpenSim.
 
 ## OSSL functions can throw a permission error, making the script not run (XEngine only)
-When a used OSSL function is not enabled, it can throw a script error and make the script not run. With YEngine we can use try() {} catch() {} and the script keeps running.
+When a used OSSL function is not enabled, it can throw a script error and make the script not run. [With YEngine we can use](http://opensimulator.org/wiki/YEngine) try() {} catch() {} and the script keeps running.
