@@ -22,3 +22,5 @@ notexture~nocolor~nohide~noshiny~hidden
 ## RLV (oc_rlvsys)
 - LED - including this in the desc will lit the prim up and glow when communicating.
 
+## Leash holder
+- leashholder - the leash particle will go from a collar to a leashholder with this in the desc
