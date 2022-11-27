@@ -15,7 +15,7 @@ notexture~nocolor~nohide~noshiny~hidden
 - alpha=i - used for restoring the prim when unhiding the collar. i is an integer (0 - 100) (TBI)
 
 ## Leashpoint prim
-- leashpoint - the leash particle will go from a collar prim with 'leashpoint' to a leashholder prim with 'leashholder' in the prim description
+- leashpoint - the leash particle will go from a collar prim with 'leashpoint' to a leashholder
 
 ## Authorizer prim (oc_auth)
 - LED - including this in the desc will lit the prim up and glow when communicating.
