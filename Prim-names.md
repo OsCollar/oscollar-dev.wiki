@@ -1,4 +1,4 @@
-Note: no idea why these are in the prim name rather than prim desc, but we have to maintain backwards compatibility anyway
+Note: no idea why these are in the prim name rather than prim desc, but we have to maintain backwards compatibility anyway. Seperators ~ can be used to have other stuff as well in the prim name.
 
 # Collar/device
 
