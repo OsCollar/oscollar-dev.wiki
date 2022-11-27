@@ -26,5 +26,3 @@ notexture~nocolor~nohide~noshiny~hidden
 ## RLV prim (oc_rlvsys)
 - LED - including this in the desc will lit the prim up and glow when communicating.
 
-# Leash holder
-- leashholder - the leash particle will go from a collar prim with 'leashpoint' to a leashholder prim with 'leashholder' in the prim description. Not having a prim in the holder with this description will have the leash particle go to avatar center (of the dominant)
