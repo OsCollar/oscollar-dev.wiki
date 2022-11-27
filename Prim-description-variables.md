@@ -3,8 +3,9 @@ Multiple variables can be seperated by ~
 ```
 notexture~nocolor~nohide~noshiny~hidden
 ```
+# Collar/device
+
 ## Any prim
-- leashpoint - assigns this link as the leashpoint (for particle leash)
 - hidden - prim will always remain invisible (alias for alpha=100)
 - notexture - used by the Themes extension
 - nocolor - used by the Themes extension
@@ -13,14 +14,17 @@ notexture~nocolor~nohide~noshiny~hidden
 - glow=f - used for restoring the prim when unhiding the collar. f is a float (0.0 - 1.0)
 - alpha=i - used for restoring the prim when unhiding the collar. i is an integer (0 - 100) (TBI)
 
-## Authorizer (oc_auth)
+## Leashpoint prim
+- leashpoint - the leash particle will go from a collar prim with 'leashpoint' to a leashholder prim with 'leashholder' in the prim description
+
+## Authorizer prim (oc_auth)
 - LED - including this in the desc will lit the prim up and glow when communicating.
 
-## Dialog (oc_dialog)
+## Dialog prim (oc_dialog)
 - LED - including this in the desc will lit the prim up and glow when communicating.
 
-## RLV (oc_rlvsys)
+## RLV prim (oc_rlvsys)
 - LED - including this in the desc will lit the prim up and glow when communicating.
 
-## Leash holder
-- leashholder - the leash particle will go from a collar to a leashholder with this in the desc
+# Leash holder
+- leashholder - the leash particle will go from a collar prim with 'leashpoint' to a leashholder prim with 'leashholder' in the prim description. Not having a prim in the holder with this description will have the leash particle go to avatar center (of the dominant)
