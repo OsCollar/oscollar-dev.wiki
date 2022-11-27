@@ -1,7 +1,6 @@
-These may be written in each prim's description
-Multiple variables can be seperated by ~
+These may be written in each prim's description. Multiple variables can be seperated by ~
 ```
-notexture~nocolor~nohide~noshiny~hidden
+nocolor~nohide~noshiny~hidden~glow=0.2
 ```
 # Collar/device
 
