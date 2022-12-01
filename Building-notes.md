@@ -1,2 +1,2 @@
-## Authorizer prim
+## Authorizer prim and blocklist prims
 If it is a prim, it MUST have *some* hollow AND pathcut to make all sides ("materials") writable with a texture. When using a mesh object instead, make sure the mesh has 8 materials.
