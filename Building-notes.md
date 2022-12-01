@@ -1,2 +1,2 @@
 ## Authorizer prim
-MUST have *some* hollow AND pathcut, any value is ok. This is because otherwise on those particular sides the textures can't be changed; and we use keys like Trusted people avatar uuid's on those sides.
+If it is a prim, it MUST have *some* hollow AND pathcut to make all sides ("materials") writable with a texture. When using a mesh object instead, make sure the mesh has 8 materials.
