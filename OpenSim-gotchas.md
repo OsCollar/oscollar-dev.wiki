@@ -58,3 +58,11 @@ When a used OSSL function is not enabled, it can throw a script error and make t
 
 ## CHANGED_OWNER never fires (XEngine only)
 Work around that by checking g_kWearer against llGetOwner()
+
+## Height changes with heel and platform at 100%
+
+Height to add to the avatar | Shoe modifier
+
+**0.08** | Heels 100%
+
+**0.07** | Platform 100%
