@@ -5,5 +5,7 @@ If the collar has seperate prims for the core scripts (preferred), then the prim
 
 Any number of 'blocklist' prims can be linked or none at all. Each blocklist can hold 8 blocked people.
 
+The core prims should have 'hidden' in the description unless they are LEDs. This is to cater for a edge case where a collar is made unhidden AND script loss occured (then the unhide function knows to keep those prims hidden).
+
 ## Remote
 After 7.0.3, The pet button prim name changed from 'pet' to 'menu pet'
