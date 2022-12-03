@@ -1,3 +1,6 @@
+## Never edit scripts when on the hypergrid
+Speaking of scripts in attachmentments here. Either do that in your home grid, OR rez the objects out and *then* edit.
+
 ## Vector not <0,0,0>
 SecondLife: if (vMyVector)  
 OpenSim: if (vMyVector != ZERO_VECTOR)  
