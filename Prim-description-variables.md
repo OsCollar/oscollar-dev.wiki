@@ -1,6 +1,6 @@
 These may be written in each prim's description. Multiple variables can be seperated by ~
 ```
-nocolor~nohide~noshiny~hidden~glow=0.2
+nocolor~nohide~noshiny~hidden~glow~0.2
 ```
 # Collar/device
 
