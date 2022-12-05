@@ -1,5 +1,5 @@
 ## Never edit scripts when on the hypergrid
-Speaking of scripts in attachmentments here. Either do that in your home grid, OR rez the objects out and *then* edit.
+Speaking of scripts in attachmentments here. Either do that in your home grid, OR rez the object out and *then* edit the script(s).
 
 ## Vector not <0,0,0>
 SecondLife: if (vMyVector)  
