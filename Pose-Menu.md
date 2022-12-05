@@ -1,0 +1,3 @@
+Adjust pose heights once, while not wearing shoes; then save [Settings](Settings Menu).
+
+The animator automatically adjusts your avatar slightly down when wearing (high) shoes/heels. This offset can be finetuned with `<prefix>heeloffset -0.1` (default is -0.1).
