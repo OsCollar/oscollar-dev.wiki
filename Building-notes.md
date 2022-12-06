@@ -11,3 +11,6 @@ The core prims should have 'hidden' in the description unless they are LEDs. Thi
 
 ## Remote
 After 7.0.3, The pet button prim name changed from 'pet' to 'menu pet'
+
+## AO
+A new invisible button has been added called 'settings'. To recover from state-loss.
