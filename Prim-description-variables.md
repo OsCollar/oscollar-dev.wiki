@@ -5,7 +5,7 @@ nocolor~nohide~noshiny~hidden~glow~0.2
 # Collar/device
 
 ## Any prim
-- hidden - prim will always remain invisible (alias for alpha=1.0)
+- hidden - prim will always remain invisible (alias for alpha=0.0)
 - notexture - used by the Themes extension
 - nocolor - used by the Themes extension
 - nohide - used by the Themes extension
