@@ -11,7 +11,7 @@ nocolor~nohide~noshiny~hidden~glow~0.2
 - nohide - used by the Themes extension
 - noshiny - used by the Themes extension
 - glow~f - used for restoring the prim when unhiding the collar. f is a float (0.0 - 1.0)
-- alpha~i - used for restoring the prim when unhiding the collar. i is a float (0.0 - 1.0) (TBI)
+- alpha~i - used for restoring the prim when unhiding the collar. i is a float (0.0 - 1.0)
 
 ## Leashpoint prim
 - leashpoint - the leash particle will go from a collar prim with 'leashpoint' to a leashholder
