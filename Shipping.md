@@ -13,7 +13,7 @@
   - 5 - Settings (oc_settings etc)
   - 6 - Animator (oc_anim etc)
   - 7 and up is unordered
-  - You can verify the core in the Help menu, if linked correctly it should say 'Optimal conditions!' else it will say 'All operational!'
+  - You can verify the core in the Help menu, if linked correctly it should say 'default' else it will say 'handmade'
   - See also [Working on the device](https://github.com/lickx/oscollar-dev/wiki/Working-on-the-device)
 
 - Update web/version
