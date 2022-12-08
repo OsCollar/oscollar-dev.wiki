@@ -13,6 +13,7 @@
   - 5 - Settings (oc_settings)
   - 6 - Animator (oc_pet)
   - 7 and up is unordered
+  - See also [Working on the device](https://github.com/lickx/oscollar-dev/wiki/Working-on-the-device)
 
 - Update web/version
 - Push master branch to stable branch
