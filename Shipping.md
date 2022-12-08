@@ -1,9 +1,18 @@
 - Remove .bookmarks notecard in LINK_ROOT
 - Remove oc_settings script in LINK_ROOT
 - Remove oc_root script in LINK_ROOT
+- Remove oc_update script in LINK_ROOT
 - Remove 'Crawl' anim from animator (but keep '~crawl')
 - Add '~jump-top' and '~jump-bottom' anims to animator
 - Make sure the 5 pieslices don't have 'LED' in the desc if they are not LEDs
+- Relink optimal:
+  - 1 - Root
+  - 2 - Authoriser (oc_auth)
+  - 3 - Dialog (oc_dialog)
+  - 4 - RLV (oc_rlvsys)
+  - 5 - Settings (oc_settings)
+  - 6 - Animator (oc_pet)
+  - 7 and up is unordered
 
 - Update web/version
 - Push master branch to stable branch
