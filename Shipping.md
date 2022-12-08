@@ -18,3 +18,5 @@
 
 - Update web/version
 - Push master branch to stable branch
+- Tag release (git tag)
+- Also create release on github
