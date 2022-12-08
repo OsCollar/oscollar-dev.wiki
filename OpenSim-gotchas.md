@@ -1,5 +1,8 @@
 ## Never edit worn scripts when on the hypergrid
-We're speaking of scripts in attachments here. Either do that in your home grid, OR rez the object out and *then* edit the script(s) inside.
+We're speaking of scripts in attachments here. Either do that in your home grid, OR rez the object out and *then* edit the script(s) inside. If you don't do this, then next session when you open the script, it will say asset not found!
+
+## Never modify an attachment when on the hypergrid
+The changes made won't stick when you relog, and will revert to the state before you started changing stuff. This also goes for object inventory!
 
 ## Vector not <0,0,0>
 SecondLife: if (vMyVector)  
