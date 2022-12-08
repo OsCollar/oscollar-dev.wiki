@@ -4,7 +4,7 @@
 - Remove oc_update script in LINK_ROOT
 - Remove 'Crawl' anim from animator (but keep '~crawl')
 - Add '~jump-top' and '~jump-bottom' anims to animator
-- Make sure the 5 pieslices don't have 'LED' in the desc if they are not LEDs
+- Make sure the Authoriser, Dialog and RLV don't have 'LED' in the desc if they are not LEDs. Do include LED if they are part of the collar design and shouldn't modify themselves. In that case they will never be pieslices.
 - Relink optimal:
   - 1 - Root
   - 2 - Authoriser (oc_auth)
