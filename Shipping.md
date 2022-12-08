@@ -10,8 +10,8 @@
   - 2 - Authoriser (oc_auth)
   - 3 - Dialog (oc_dialog)
   - 4 - RLV (oc_rlvsys)
-  - 5 - Settings (oc_settings)
-  - 6 - Animator (oc_pet)
+  - 5 - Settings (oc_settings etc)
+  - 6 - Animator (oc_anim etc)
   - 7 and up is unordered
   - You can verify the core in the Help menu, if linked correctly it should say 'Optimal conditions!' else it will say 'All operational!'
   - See also [Working on the device](https://github.com/lickx/oscollar-dev/wiki/Working-on-the-device)
