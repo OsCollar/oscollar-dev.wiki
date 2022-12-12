@@ -17,3 +17,10 @@ A new invisible button has been added called 'settings'. To recover from state-l
 
 ## Meshlabel
 These used to be hardcoded to 6 characters (6 materials) but now can be any size up to 8 per mesh. When combining multiple labels, all labels need to contain the same amount of characters. So 2x8 is fine, but 1x8 and 1x4 will cause issues.
+
+## Locks
+For simple designs, just use Lock as prim name. For fancier designs use both OpenLock and ClosedLock:  
+/Note these are in the name not description/
+Lock - If there is just 1 lock design, use this in the lock prim names  
+OpenLock - These prims will only be shown when the device is unlocked  
+ClosedLock - These prims will only be shown when the device is locked  
