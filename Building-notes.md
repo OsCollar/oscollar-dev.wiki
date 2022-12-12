@@ -20,7 +20,7 @@ These used to be hardcoded to 6 characters (6 materials) but now can be any size
 
 ## Locks
 For simple designs, just use Lock as prim name. For fancier designs use both OpenLock and ClosedLock:  
-/Note these are in the name not description/
+*Note these are in the name not description*
 Lock - If there is just 1 lock design, use this in the lock prim names  
 OpenLock - These prims will only be shown when the device is unlocked  
 ClosedLock - These prims will only be shown when the device is locked  
