@@ -20,3 +20,6 @@
 - Push master branch to stable branch
 - Tag release (git tag)
 - Also create release on github
+
+## Installers
+Edit .name in installers accordingly to current version
