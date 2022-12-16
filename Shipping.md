@@ -12,8 +12,8 @@
   - Link 6 - Animator (oc_anim etc)
   - Link 7 and up is unordered
 - Include these inventory items:
-  - oc_lock (sound)
-  - oc_unlock (sound)
+  - sound_lock (sound)
+  - sound_unlock (sound)
   - leash_chain (texture)
   - leash_silk (texture)
   - bell_* (sound, if we have a bell on the device)
@@ -33,8 +33,8 @@ For end users, the updater will handle this.
 ## AO
 - If there is an invisible button named 'settings', this needs to be unlinked and removed since 2022.12.16. These settings are now stored on the rootprim description.
 - Include these inventory items:
-  - oc_lock (sound)
-  - oc_unlock (sound)
+  - sound_lock (sound)
+  - sound_unlock (sound)
   - button_minimize_dark (texture)
   - button_power_dark (texture)
   - button_sitany_dark (texture)
