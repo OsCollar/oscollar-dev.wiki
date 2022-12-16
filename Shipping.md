@@ -17,8 +17,8 @@
   - leash_chain (texture)
   - leash_silk (texture)
   - bell_* (sound, if we have a bell on the device)
-  - In the authorizer (link 2), oc_dropsound  
-  For end users, the updater will handle this.
+  - In the authorizer (link 2), oc_dropsound
+For end users, the updater will handle this.
 - Deprecated in the updater:
   - .help (notecard, replaced by 'OsCollar Help')
   - .license (notecard, replaced by 'OsCollar License')
@@ -41,7 +41,7 @@
   - button_power_light (texture)
   - button_sitany_light (texture)
   - button_menu_light (texture)
-  For end users, the updater will handle this.
+For end users, the updater will handle this.
 
 ## Installers
 Edit .name in installers accordingly to current version
