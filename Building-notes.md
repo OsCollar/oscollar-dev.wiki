@@ -12,9 +12,6 @@ The core prims should have 'hidden' in the description unless they are LEDs. Thi
 ## Remote
 After 7.0.3, The pet button prim name changed from 'pet' to 'menu pet'
 
-## AO
-A new invisible button has been added called 'settings'. To recover from state-loss.
-
 ## Meshlabel
 These used to be hardcoded to 6 characters (6 materials) but now can be any size up to 8 per mesh. When combining multiple labels, all labels need to contain the same amount of characters. So 2x8 is fine, but 1x8 and 1x4 will cause issues.
 
