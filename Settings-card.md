@@ -24,5 +24,5 @@ Developers can use %DEVICENAME% and %DEVICETYPE% in dialogs and it will be subst
 
 
 ## Custom lock and unlock sounds
-LOCK=locksound~MyLockSound~unlocksound~MyUnlockSound
+LOCK=locksound\~MyLockSound\~unlocksound\~MyUnlockSound
 If not set, will default to 'sound_lock' and 'sound_unlock' in object inventory.
