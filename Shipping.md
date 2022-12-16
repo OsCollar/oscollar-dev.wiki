@@ -17,6 +17,7 @@
   - leash_chain (texture)
   - leash_silk (texture)
   - bell_* (sound, if we have a bell on the device)
+  - In the authorizer (link 2), oc_dropsound
   For end users, the updater will handle this.
 - Deprecated in the updater:
   - .help (notecard, replaced by 'OsCollar Help')
