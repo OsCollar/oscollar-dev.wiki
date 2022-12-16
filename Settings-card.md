@@ -27,7 +27,7 @@ If not set, defaults to the 'leash_chain' and 'leash_silk' textures in object in
 To override the default lock and unlock sounds:
 
 `
-LOCK=locksound\~MyLockSound\~unlocksound\~MyUnlockSound
+LOCK=locksound~MyLockSound~unlocksound~MyUnlockSound
 `
 
 If not set, will default to 'sound_lock' and 'sound_unlock' in object inventory. Note that collar creators shouldn't replace these default lock sounds, as they might be overwritten by a future update.
