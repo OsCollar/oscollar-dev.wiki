@@ -11,12 +11,27 @@
   - Link 5 - Settings (oc_settings etc)
   - Link 6 - Animator (oc_anim etc)
   - Link 7 and up is unordered
-- Include these inventory items: sound_lock, sound_unlock, leash_chain, leash_silk
+- Include these inventory items:
+  - oc_lock (sound)
+  - oc_unlock (sound)
+  - leash_chain (texture)
+  - leash_silk (texture)
 - Deprecated in the updater: oc_root, oc_update, oc_lock
 
 ## AO
 - If there is an invisible button named 'settings', this needs to be unlinked and removed since 2022.12.16. These settings are now stored on the rootprim description.
-- Include these inventory items: oc_ao_lock, oc_ao_unlock, as well as 8 button textures. For end users, the updater will handle this.
+- Include these inventory items:
+  - oc_lock (sound)
+  - oc_unlock (sound)
+  - button_minimize_dark (texture)
+  - button_power_dark (texture)
+  - button_sitany_dark (texture)
+  - button_menu_dark (texture)
+  - button_minimize_light (texture)
+  - button_power_light (texture)
+  - button_sitany_light (texture)
+  - button_menu_light (texture)
+  For end users, the updater will handle this.
 
 ## Installers
 Edit .name in installers accordingly to current version
