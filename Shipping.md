@@ -16,8 +16,16 @@
   - oc_unlock (sound)
   - leash_chain (texture)
   - leash_silk (texture)
-  - bell_* (sound)
-- Deprecated in the updater: .help, .license, oc_root, oc_update, oc_lock, leash_Silk, leash_Chain
+  - bell_* (sound, if we have a bell on the device)
+  For end users, the updater will handle this.
+- Deprecated in the updater:
+  - .help (notecard, replaced by 'OsCollar Help')
+  - .license (notecard, replaced by 'OsCollar License')
+  - oc_root (script, replaced by oc_sys)
+  - oc_update (script, replaced by oc_sys)
+  - oc_lock (script, replaced by oc_sys)
+  - leash_Chain (texture, replaced by leash_chain)
+  - leash_Silk (texture, replaced by leash_silk)
 
 ## AO
 - If there is an invisible button named 'settings', this needs to be unlinked and removed since 2022.12.16. These settings are now stored on the rootprim description.
