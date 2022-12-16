@@ -17,11 +17,11 @@ nocolor~nohide~noshiny~hidden~glow~0.2
 - leashpoint - the leash particle will go from a collar prim with 'leashpoint' to a leashholder
 
 ## Authorizer prim (oc_auth)
-- LED - including this in the desc will lit the prim up and glow when communicating. This needs to be the first keyword in the prim description.
+- LED - starting the prim description with LED will lit the prim up and glow when communicating. This needs to be the first keyword in the prim description.
 
 ## Dialog prim (oc_dialog)
-- LED - including this in the desc will lit the prim up and glow when communicating. This needs to be the first keyword in the prim description.
+- LED - starting the prim description with LED will lit the prim up and glow when communicating. This needs to be the first keyword in the prim description.
 
 ## RLV prim (oc_rlvsys)
-- LED - including this in the desc will lit the prim up and glow when communicating. This needs to be the first keyword in the prim description.
+- LED - starting the prim description with LED will lit the prim up and glow when communicating. This needs to be the first keyword in the prim description.
 
