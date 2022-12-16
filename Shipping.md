@@ -17,7 +17,7 @@
   - leash_chain (texture)
   - leash_silk (texture)
   - bell_* (sound, if we have a bell on the device)
-  - In the authorizer (link 2), oc_dropsound
+  - sound_808drop (sound, for in the authorizer, link 2)
 
 For end users, the updater will handle this.
 - Deprecated in the updater:
@@ -35,14 +35,14 @@ For end users, the updater will handle this.
 - Include these inventory items:
   - sound_lock (sound)
   - sound_unlock (sound)
-  - button_minimize_dark (texture)
-  - button_power_dark (texture)
-  - button_sitany_dark (texture)
-  - button_menu_dark (texture)
-  - button_minimize_light (texture)
-  - button_power_light (texture)
-  - button_sitany_light (texture)
-  - button_menu_light (texture)
+  - button_dark_opensim
+  - button_dark_io
+  - button_dark_groundsit
+  - button_dark_menu
+  - button_light_opensim
+  - button_light_io
+  - button_light_groundsit
+  - button_light_menu
 
 For end users, the updater will handle this.
 
