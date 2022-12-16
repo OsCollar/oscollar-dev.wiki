@@ -17,10 +17,10 @@ Developers can then use %DEVICENAME% and %DEVICETYPE% in menu code and they will
 To override the default particle textures for the chain and silk mode of the collar leash:  
 
 `
-PARTICLE=C_Texture~MyChainTexture~R_Texture~MySilkTexture
+PARTICLE=C_Texture~leash_MyChainTexture~R_Texture~leash_MySilkTexture
 `
 
-Include your new textures in the device, prefixed with 'leash_'. After the change you must reset the collar scripts or weirdness is bound to happen.  
+Include your new textures in the device, renamed with the prefix 'leash_' (like 'leash_MyChainTexture'). After the change you must reset the collar scripts or weirdness is bound to happen.  [isn't that solved with just re-loading the settings card? --lickx]
 
 If not set, defaults to the 'leash_chain' and 'leash_silk' textures in object inventory. Note that collar creators shouldn't replace these default textures, as they might be overwritten by a future update.
 
