@@ -1,5 +1,5 @@
 ## Override the particle texture
-To set custom particle textures for the chain and silk mode of the collar leash:
+To set custom particle textures for the chain and silk mode of the collar leash:  
 `
 PARTICLE=C_Texture~(NAME OR UUID OF THE CUSTOM TEXTURE)~R_Texture~(NAME OR UUID OF THE CUSTOM TEXTURE)
 `
