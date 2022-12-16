@@ -16,7 +16,8 @@
   - oc_unlock (sound)
   - leash_chain (texture)
   - leash_silk (texture)
-- Deprecated in the updater: oc_root, oc_update, oc_lock
+  - bell_* (sound)
+- Deprecated in the updater: .help, .license, oc_root, oc_update, oc_lock, leash_Silk, leash_Chain
 
 ## AO
 - If there is an invisible button named 'settings', this needs to be unlinked and removed since 2022.12.16. These settings are now stored on the rootprim description.
