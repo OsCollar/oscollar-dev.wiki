@@ -1,25 +1,29 @@
-- Remove .bookmarks notecard in LINK_ROOT
-- Remove oc_settings script in LINK_ROOT
-- Remove oc_root script in LINK_ROOT
-- Remove oc_update script in LINK_ROOT
+## Device
 - Remove 'Crawl' anim from animator (but keep '~crawl')
+- Remove .bookmarks notecard if no oc_bookmarks app is installed
 - Add '~jump-top' and '~jump-bottom' anims to animator
-- Make sure the Authoriser, Dialog and RLV don't have 'LED' in the desc if they are not LEDs. Do include LED if they are part of the collar design and shouldn't modify themselves. In that case they will never be pieslices.
-- Relink optimal:
-  - 1 - Root
-  - 2 - Authoriser (oc_auth)
-  - 3 - Dialog (oc_dialog)
-  - 4 - RLV (oc_rlvsys)
-  - 5 - Settings (oc_settings etc)
-  - 6 - Animator (oc_anim etc)
-  - 7 and up is unordered
-  - You can verify the core in the Help menu, if linked correctly it should say 'default' else it will say 'handmade'
-  - See also [Working on the device](https://github.com/lickx/oscollar-dev/wiki/Working-on-the-device)
+- Make sure the prim description of Authoriser, Dialog and RLV start with 'LED' if they are LEDs.
+- Our default collar core should be professional (check integrity in Help menu):
+  - Link 1 - Root
+  - Link 2 - Authoriser (oc_auth)
+  - Link 3 - Dialog (oc_dialog)
+  - Link 4 - RLV (oc_rlvsys)
+  - Link 5 - Settings (oc_settings etc)
+  - Link 6 - Animator (oc_anim etc)
+  - Link 7 and up is unordered
+- Include these inventory items: sound_lock, sound_unlock, leash_chain, leash_silk
+- Deprecated in the updater: oc_root, oc_update, oc_lock
 
-- Update web/version
-- Push master branch to stable branch
-- Tag release (git tag)
-- Also create release on github
+## AO
+- If there is an invisible button named 'settings', this needs to be unlinked and removed since 2022.12.16. These settings are now stored on the rootprim description.
+- Include these inventory items: sound_Lock, sound_Unlock, as well as 8 button textures. For end users, the updater will handle this.
 
 ## Installers
 Edit .name in installers accordingly to current version
+
+## Actual Release
+- Update versions in oc_sys, oc_remote_sys, oc_ao
+- Update web/device, web/remote, web/ao with same versions
+- Merge master branch into stable branch
+- git tag
+- Also create release on github
