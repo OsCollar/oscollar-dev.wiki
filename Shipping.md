@@ -16,7 +16,7 @@
 
 ## AO
 - If there is an invisible button named 'settings', this needs to be unlinked and removed since 2022.12.16. These settings are now stored on the rootprim description.
-- Include these inventory items: sound_Lock, sound_Unlock, as well as 8 button textures. For end users, the updater will handle this.
+- Include these inventory items: oc_ao_lock, oc_ao_unlock, as well as 8 button textures. For end users, the updater will handle this.
 
 ## Installers
 Edit .name in installers accordingly to current version
