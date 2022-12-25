@@ -36,23 +36,27 @@
 
 ## AO
 - If there is an invisible button named 'settings', this needs to be unlinked and removed since 2022.12.16. These settings are now stored on the rootprim description.
+- A 5th button needs to be linked for collar access.
 - Include these inventory items (For end users, the updater will handle this):
   - sound_lock (sound)
   - sound_unlock (sound)
-  - button_dark_opensim
+  - button_dark_access
   - button_dark_io
   - button_dark_groundsit
   - button_dark_menu
-  - button_light_opensim
+  - button_dark_opensim
+  - button_light_access
   - button_light_io
   - button_light_groundsit
   - button_light_menu
+  - button_light_opensim
 
 ## Installers
 Edit .name in installers accordingly to current version.  
 Make sure the following is in the installer:
   - sound_installer_start (sound)
   - sound_installer_finish (sound)
+Make sure the oc_installer_sys script is the latest. It will autodetect the type of installation (either to collar, remote, or AO)
 
 ## Actual Release
 - Update versions in oc_sys, oc_remote_sys, oc_ao
