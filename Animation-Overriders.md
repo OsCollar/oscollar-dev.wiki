@@ -4,7 +4,7 @@ There was an issue in OpenSim where you had to turn off the AO before sitting on
 ## ZHAO AO
 There are many old versions of ZHAO making the rounds in OpenSim. When using such a version, please update the core script to the 'seamless sit' variant; this will automatically disable the AO sit when sitting on something that plays an animation. Or even better, upgrade to the server-side variant of the core script.
 
-Simply drop in the ZHAO-OSCollar Link script to have ZHAO cooperate with the collar. It will then suspend the AO when playing animations in the Poses menu, and suspend the AO while walking leashed (crawl).
+Simply drop in the ZHAO-OSCollar Link script to have ZHAO cooperate with the collar. It will then suspend the AO when playing animations in the Poses menu, and suspend the AO while walking leashed (called antislide in the old days).
 
 ## Firestorm AO
 Please don't use this, it's broken and only part of it works since the bridge is hardcoded not to ever be created/worn in grids other than SL. It is the bridge script that would do what OSCollar AO and the ZHAO-OSCollar Link script does; namely suspending and resuming the AO when needed.
