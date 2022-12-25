@@ -1,12 +1,12 @@
 ## OSCollar AO
-There was an issue in OpenSim where you had to turn off the AO before sitting on some objects. This is fixed since 2022-12-24 in [commit](https://github.com/opensim/opensim/commit/60d4724284b496c029540374b32b28c1af0de3be). Note that this is only fixed in the OpenSim dotnet6 branch, not the old Mono one that still everyone uses. This bug affected any AO that uses server-side overrides with [llSetAnimationOverride()](https://wiki.secondlife.com/wiki/LlSetAnimationOverride), like OSCollar AO, Khaos, SmartAO, etc.
+There was an issue in OpenSim where you had to turn off the AO before sitting on some objects. This is fixed since 2022-12-24 in OpenSim [commit](https://github.com/opensim/opensim/commit/60d4724284b496c029540374b32b28c1af0de3be). Note that this is only fixed in the OpenSim dotnet6 branch, not the old Mono one that still everyone uses. This bug affected any AO that uses server-side overrides with [llSetAnimationOverride()](https://wiki.secondlife.com/wiki/LlSetAnimationOverride), like OSCollar AO, Khaos, SmartAO, etc.
 
 ## ZHAO AO
 There are many old versions of ZHAO making the rounds in OpenSim. When using such a version, please update the core script to the 'seamless sit' variant; this will automatically disable the AO sit when sitting on something that plays an animation. Or even better, upgrade to the server-side variant of the core script.
 
-Simply drop in the ZHAO-OSCollar Link script to have ZHAO cooperate with the collar. It will then suspend the AO when playing animations in the Poses menu, AND suspend the AO while walking leashed (crawl).
+Simply drop in the ZHAO-OSCollar Link script to have ZHAO cooperate with the collar. It will then suspend the AO when playing animations in the Poses menu, and suspend the AO while walking leashed (crawl).
 
 ## Firestorm AO
 Please don't use this, it's broken and only part of it works since the bridge is hardcoded not to ever be created/worn in grids other than SL. It is the bridge script that would do what OSCollar AO and the ZHAO-OSCollar Link script does; namely suspending and resuming the AO when needed.
 
-If your only reason to use the built-in AO is because of [mantis 8366](http://opensimulator.org/mantis/view.php?id=8366), please consider applying the patch attached to that mantis for your own regions; or ask your grid/sim administrator to integrate the patch.
+If your only reason to use the built-in AO is because of [mantis 8366](http://opensimulator.org/mantis/view.php?id=8366), please consider applying the patch attached to that mantis for your own regions; or ask your grid/sim administrator to roll out the patch.
