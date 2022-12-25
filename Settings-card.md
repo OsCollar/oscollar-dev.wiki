@@ -33,4 +33,4 @@ LOCK=locksound~MyLockSound~unlocksound~MyUnlockSound
 
 Include your new sounds in the device.  
 
-If not set, will default to 'sound_lock' and 'sound_unlock' in object inventory. Note that collar creators shouldn't replace these default lock sounds, as they might be overwritten by a future update.
+If not set, will default to 'sound_lock' and 'sound_unlock' in object inventory. Note that device creators shouldn't replace these default lock sounds, as they might be overwritten by a future update.
