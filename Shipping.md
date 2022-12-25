@@ -56,6 +56,7 @@ Edit .name in installers accordingly to current version.
 Make sure the following is in the installer:
   - sound_installer_start (sound)
   - sound_installer_finish (sound)
+
 Make sure the oc_installer_sys script is the latest. It will autodetect the type of installation (either to collar, remote, or AO)
 
 ## Actual Release
