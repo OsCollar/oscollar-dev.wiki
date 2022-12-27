@@ -21,6 +21,7 @@
   - Leash Holder (object)
   - Leash Post (object)
   - Pretty Balloon (object)
+  - Zhao-OsCollar Link script?
 
 - Deprecated in the updater:
   - .help (notecard, replaced by 'OsCollar Help')
@@ -65,3 +66,6 @@ Make sure the oc_installer_sys script is the latest. It will autodetect the type
 - Merge master branch into stable branch
 - git tag
 - Also create release on github
+
+## Misc
+- Leash holder: include latest leash script from Spares folder
