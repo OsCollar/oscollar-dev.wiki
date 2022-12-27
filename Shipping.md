@@ -32,8 +32,8 @@
   - oc_update (script, replaced by oc_sys)
   - leash_Chain (texture, replaced by leash_chain)
   - leash_Silk (texture, replaced by leash_silk)
-  - Chain LC (texture, replaced by leash_chain)
-  - Leash LC (texture, replaced by leash_silk)
+  - --Chain LC (don't deprecate, is a creator's custom texture)--
+  - --Leash LC (don't deprecate, is a creator's custom texture)--
 
 ## AO
 - If there is an invisible button named 'settings', this needs to be unlinked and removed since 2022.12.16. These settings are now stored on the rootprim description.
