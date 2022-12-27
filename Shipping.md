@@ -37,7 +37,7 @@
 
 ## AO
 - If there is an invisible button named 'settings', this needs to be unlinked and removed since 2022.12.16. These settings are now stored on the rootprim description.
-- A 5th button needs to be linked for collar access.
+- A 5th button needs to be linked for collar access (todo: lookup name/desc)
 - Include these inventory items (For end users, the updater will handle this):
   - sound_lock (sound)
   - sound_unlock (sound)
