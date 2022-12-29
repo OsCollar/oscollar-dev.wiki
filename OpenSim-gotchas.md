@@ -6,6 +6,9 @@ The changes made won't stick when you relog, and will revert to the state before
 
 One solution is to have your grid run with Hypergrid 1.5 and 'RestrictInventoryAccess = false'. This will also allow access to the #RLV folder on the hypergrid. OSGrid does this. Alternatively, when stuck with Hypergrid 2.0, only edit attachments when they are in 'My Suitcase'. Either way, the above warning of NOT editing scripts inside still applies!
 
+## Non initialized global keys are not NULL_KEY
+They are "" instead (an empty string). Always initialise global keys with NULL_KEY or another valid UUID!
+
 ## Vector not <0,0,0>
 SecondLife: if (vMyVector)  
 OpenSim: if (vMyVector != ZERO_VECTOR)  
