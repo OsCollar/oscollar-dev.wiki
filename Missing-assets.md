@@ -1,6 +1,6 @@
 ## Sounds
-- Default sound for oc_shocker (~shock)
-- Default sound for oc_badwords (~badword)
+- Default sound for oc_shocker (~shocksound)
+- Default sound for oc_badwords (~badwordsound)
 
 ## Textures
 Fonts for the legacy oc_label app:
