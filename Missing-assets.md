@@ -9,6 +9,3 @@ Fonts for the legacy oc_label app:
 - Serif 1 (2c1e3fa3-9bdb-2537-e50d-2deb6f2fa22c)
 - Serif 2 (bf2b6c21-e3d7-877b-15dc-ad666b6c14fe)
 - LCD (014291dc-7fd5-4587-413a-0d690a991ae1)
-
-## Animations
-- Default anim for oc_badwords (~badword)
