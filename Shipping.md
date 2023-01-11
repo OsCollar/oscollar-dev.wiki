@@ -37,16 +37,16 @@
 
 ## AO
 - If there is an invisible button named 'settings', this needs to be unlinked and removed since 2022.12.16. These settings are now stored on the rootprim description.
-- A 5th button needs to be linked for collar access (todo: lookup name/desc)
+- A 5th button needs to be linked named 'device' for device access
 - Include these inventory items (For end users, the updater will handle this):
   - sound_lock (sound)
   - sound_unlock (sound)
-  - button_dark_access
+  - button_dark_device
   - button_dark_io
   - button_dark_groundsit
   - button_dark_menu
   - button_dark_opensim
-  - button_light_access
+  - button_light_device
   - button_light_io
   - button_light_groundsit
   - button_light_menu
