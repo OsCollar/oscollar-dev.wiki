@@ -1,4 +1,6 @@
 ## OSCollar AO
+OsCollar AO supports loading ZHAO notecards. It features a device button for easily accessing your collar menu, and a button for ground-sitting anywhere. It fully supports auto suspend-resume (OpenCollar and Lockguard protocols).
+
 There was an issue in OpenSim where you had to turn off the AO before sitting on some objects. This is fixed since 2022-12-24 in OpenSim dotnet and master branches; so you would need to self-compile OpenSim until the next official OpenSim release. This bug affected any AO that uses server-side overrides with [llSetAnimationOverride()](https://wiki.secondlife.com/wiki/LlSetAnimationOverride), like OSCollar AO, Khaos, SmartAO, etc.
 
 ## ZHAO AO
