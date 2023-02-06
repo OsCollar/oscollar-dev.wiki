@@ -38,7 +38,7 @@ OpenSim: if (llGetListLength(lMyList) > 0)
 SecondLife: if (lMyList==[])  
 OpenSim: if (llGetListLength(lMyList) == 0)  
 
-## Don't redeclare variables within scope:
+## Don't redeclare variables within scope (XEngine):
 ```
 integer i = 3;
 for ( ; ; ) {
@@ -59,11 +59,11 @@ There are some interesting ossl functions but most can't be used in attachments 
 ## llMinEventDelay(float delay)
 Either works somewhat at times > 0.5 or doesn't work reliably at all. Best to comment out this function.
 
-## llSleep(float delay) (affects XEngine only)
+## llSleep(float delay) (XEngine)
 Will cause a lock on the sim's mainthread, causing lag. Avoid this as much as possible by using the timer instead. 
 
-## Delays
-Generally delays < 0.5 such as used by llSetTimerEvent() are not reliable. Will be improved once YEngine replaces XEngine in OpenSim.
+## Timers (XEngine)
+Generally timers < 0.5 such as used by llSetTimerEvent() are not reliable. Will be improved once YEngine replaces XEngine in OpenSim, in which the default smallest value can be 0.1
 
 ## OSSL functions can throw a permission error, making the script not run (XEngine only)
 When a used OSSL function is not enabled, it can throw a script error and make the script not run. [With YEngine we can use](http://opensimulator.org/wiki/YEngine) try() {} catch() {} and the script keeps running.
