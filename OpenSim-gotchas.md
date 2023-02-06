@@ -28,6 +28,7 @@ OpenSim: if ((~Expr1) && (~Expr2))
 ## Replace a string within a string
 SecondLife: llDumpList2String(llParseStringKeepNulls((sSource = "") + sSource, [sSearch], []), sReplace);  
 OpenSim: [osReplaceString](http://opensimulator.org/wiki/OsReplaceString)(sSource, sSearch, sReplace, -1, 0);  
+Since january 2023 [llReplaceSubString](https://wiki.secondlife.com/wiki/LlReplaceSubString) landed in OpenSim git, but we should keep using osReplaceString for the coming time (many grids/sims use old versions of OS)
 
 ## List has elements:
 SecondLife: if (lMyList) or if (lMyList!=[])  
