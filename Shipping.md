@@ -32,12 +32,10 @@
   - oc_update (script, replaced by oc_sys)
   - leash_Chain (texture, replaced by leash_chain)
   - leash_Silk (texture, replaced by leash_silk)
-  - --Chain LC (don't deprecate, is a creator's custom texture)--
-  - --Leash LC (don't deprecate, is a creator's custom texture)--
 
 ## AO
 - If there is an invisible button named 'settings', this needs to be unlinked and removed since 2022.12.16. These settings are now stored on the rootprim description.
-- A 5th button needs to be linked named 'device' for device access
+- A 5th button needs to be linked named 'device' for device access (collar menu)
 - Include these inventory items (For end users, the updater will handle this):
   - sound_lock (sound)
   - sound_unlock (sound)
