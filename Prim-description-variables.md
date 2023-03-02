@@ -5,7 +5,7 @@ nocolor~nohide~noshiny~hidden~glow~0.2
 # Collar/device
 
 ## Any prim
-- hidden - prim will always remain invisible (alias for alpha=0.0)
+- hidden - prim will always remain invisible (alias for alpha~0.0)
 - notexture - used by the Themes extension
 - nocolor - used by the Themes extension
 - nohide - used by the Themes extension
@@ -14,7 +14,7 @@ nocolor~nohide~noshiny~hidden~glow~0.2
 - alpha~f - used for restoring the prim when unhiding the collar. f is a float (0.0=invisible - 1.0=solid)
 
 ## Leashpoint prim
-- leashpoint - the leash particle will go from a collar prim with 'leashpoint' to a leashholder
+- leashpoint - the leash particles will go from a collar prim with 'leashpoint' to a leashholder
 
 ## Authorizer prim (oc_auth)
 - LED - starting the prim description with LED will lit the prim up and glow when communicating. This needs to be the first keyword in the prim description.
