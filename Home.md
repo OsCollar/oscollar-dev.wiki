@@ -1,5 +1,3 @@
-The current version is 2023.01.10
-
 [The source code is licensed GNU GPL 2](https://github.com/lickx/oscollar-dev/raw/master/LICENSE)
 
 Get OsCollar at:
