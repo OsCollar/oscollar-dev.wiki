@@ -4,7 +4,7 @@ OsCollar AO supports loading ZHAO notecards. It features a device button for eas
 In old OpenSim versions, there was an issue where you had to turn off the AO before sitting on sit targets, or you wouldn't be properly animated. This has been fixed since OpenSim 0.9.2.2 (released march 2023). This bug affected any AO that uses server-side overrides with [llSetAnimationOverride()](https://wiki.secondlife.com/wiki/LlSetAnimationOverride), like OSCollar AO, Khaos, SmartAO, etc.
 
 ## ZHAO AO
-There are many old versions of ZHAO making the rounds in OpenSim. When using such a version, please update the core script to the 'seamless sit' variant; this will automatically disable the AO sit when sitting on something that plays an animation. Or even better, upgrade to the server-side variant of the core script that uses [llSetAnimationOverride()](https://wiki.secondlife.com/wiki/LlSetAnimationOverride).
+There are many variants of ZHAO making the rounds in OpenSim, some more buggy than the other. When using a ZHAO AO, please update the core script to the 'seamless sit' variant; this will automatically disable the AO sit when sitting on a target that plays an animation.
 
 Simply drop in the ZHAO-OSCollar Link script to have ZHAO cooperate with the collar. It will then suspend the AO when playing animations in the Poses menu, and suspend the AO while walking leashed (called antislide in the old days).
 
