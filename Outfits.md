@@ -1,0 +1,54 @@
+# RLV->Outfits allow owners to redress the avatar.
+In RLV->Outfits are all your outfits, each in their own folder.
+In RLV->Core you can keep things that you always want to wear with any outfit.
+So a basic setup looks like:
+```
+#RLV/
+  Core/
+    OSCollar AO
+    My favourite hair
+    Mesh body
+    Mesh head
+    Other HUDs etc
+  Outfits/
+    Outfitname1/
+      Mesh heels (object)
+      Mesh jacket (object)
+      Mesh skirt (object)
+      System tanktop (wearable, visible)
+      Panties (object)
+    Outfitname2/
+      etc.
+```
+
+
+# RLV->Undress app (advanced users)
+This allows an owner to strip a clothing by means of SmartStrip. It requires you to subfolder each outfit, along with wearables (which may also be invisible).
+
+A setup might look like:
+```
+#RLV/
+  Core/
+  Outfits/
+    Outfitname1/
+      Heels/
+        Mesh heels (object)
+        Smart shoebase (wearable, invisible)
+      Jacket/
+        Mesh jacket (object)
+        Smart jacket (wearable, invisible)
+      Skirt/
+        Mesh skirt (object)
+        Smart pants (wearable, invisible)
+      Tanktop/
+        System tanktop (wearable, visible)
+      Underwear/
+        Panties (object)
+        Smart underpants (wearable, invisible)
+    Outfitname2/
+      etc.
+```
+
+Now, whenever a type of wearable is stripped through the RLV->Undress menu, everything else in the folder of the wearable is stripped too.
+
+In summary: mesh clothing or sculpt objects (like sculpted armcuffs) can be stripped by stripping a system wearable (which may be invisible) in the same folder.
