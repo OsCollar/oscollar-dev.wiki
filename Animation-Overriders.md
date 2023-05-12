@@ -1,6 +1,8 @@
 ## OSCollar AO
 OsCollar AO supports loading ZHAO notecards. It features a device button for easily accessing your collar menu, and a button for ground-sitting anywhere. It fully supports auto suspend-resume (OpenCollar and Lockguard protocols).
 
+Also new is the possibility to have your other attachments load an animation set, or fall back to the Default card if a given cardname does not exist. The collar uses this feature when changing outfits (in RLV->Outfits). This way you can have a special animation set for certain outfits, and the Default fallback card with your most used animations for any other outfits. For example a ponygirl outfit might need specialized animations.
+
 In old OpenSim versions, there was an issue where you had to turn off the AO before sitting on sit targets, or you wouldn't be properly animated. This has been fixed since OpenSim 0.9.2.2 (released march 2023). This bug affected any AO that uses server-side overrides with [llSetAnimationOverride()](https://wiki.secondlife.com/wiki/LlSetAnimationOverride), like OSCollar AO, Khaos, SmartAO, etc.
 
 ## ZHAO AO
