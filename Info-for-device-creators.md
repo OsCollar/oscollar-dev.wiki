@@ -4,13 +4,13 @@
 - Link 3 - Dialog (oc_dialog)
 - Link 4 - RLV (oc_rlvsys)
 - Link 5 - Settings (oc_settings, .settings)
-- Link 6 - Animator (oc_anim, oc_pet, animations)
+- Link 6 - Animator (oc_anim, oc_pet, animations)  
 These 6 links are the minimum: the root link and the 5 core links. Additionally you can add:
 - floattext prim (invisible, no inventory, used by oc_titler)
 - leashpoint prim (invisible, no inventory, used by oc_particle, needs 'leashpoint' in the description). This is where the leash particles are drawn to.
 
 ## Rez it out!
-When the device is rezzed, a pie of 5 slices (cores) will appear above the collar. These are:
+When the device is rezzed, a pie of 5 slices (cores) will appear above the collar representing the core links:
 
 * Authoriser - Manages authorised and blocked people
 * Dialog - Any dialogs are presented by this core
