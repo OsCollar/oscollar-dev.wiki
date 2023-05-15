@@ -1,7 +1,7 @@
 Changes since the last release in 2018:
 
 * Authoriser stores stuff (owner, trusted etc) to the linkset, not notecard
-* Heelsize (if worn) is taken into account with groundsit offsets (AO+collar)
+* Heelsize (if worn) is taken into account with animation offsets (AO+collar)
 * Nearly all artwork assets have been replaced with new originals
 * New (optimized) relay is now the default, smartstrip re-enabled
 * Option to always allow attaching things even when restrained/stripped
