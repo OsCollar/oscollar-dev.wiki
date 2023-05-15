@@ -21,6 +21,7 @@ So a basic setup looks like:
       etc.
 ```
 
+When changing an outfit to "My Outfit", the OSCollar AO is instructed to look for an animaton set called "My Outfit" and will load it if found. If there is no notecard for a given outfit, the notecard "Default" is loaded instead (if not already active).
 
 # RLV->Undress app (advanced users)
 This allows an owner to strip a clothing by means of SmartStrip. It requires you to subfolder each outfit, along with wearables (which may also be invisible).
