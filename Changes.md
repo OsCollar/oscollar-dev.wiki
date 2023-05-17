@@ -6,7 +6,7 @@ Changes since the last release in 2018:
 * New (optimized) relay is now the default, smartstrip re-enabled
 * Option to always allow attaching things even when restrained/stripped
 * When rezzed, the core prims show visibly as in pie-slices (if not LEDs)
-* Blocklist size as big as the number of blocklist prims linked (default 2x8 slots)
+* Persistant blocklist as big as 8 times the number of blocklist prims linked (default 8x2 slots)
 * All known XEngine/YEngine incompatibilities mitigated
 * Better persistence of settings on AO and Owners HUD, including button layout
 * Owners HUD shows the initial of the sub's name if no photo is found
