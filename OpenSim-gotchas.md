@@ -1,10 +1,10 @@
-## Never edit worn scripts when on the hypergrid
-We're speaking of scripts in attachments here. Either do that in your home grid, OR rez the object out and *then* edit the script(s) inside. If you don't do this, then next session when you open the script, it will say asset not found!
+## Never edit/compile worn scripts when on the hypergrid
+We're speaking of scripts in attachments here. Either do that in your home grid, OR rez the object out and *then* edit/compile the script(s) inside. If you don't do this, then next session when you open the script, it will say asset not found!
 
 ## Never modify an attachment when on the hypergrid
 The changes made won't stick when you relog, and will revert to the state before you started changing stuff. This also goes for object inventory!
 
-One solution is to have your grid run with Hypergrid 1.5 and 'RestrictInventoryAccess = false'. This will also allow access to the #RLV folder on the hypergrid. OSGrid does this. Alternatively, when stuck with Hypergrid 2.0, only edit attachments when they are in 'My Suitcase'. Either way, the above warning of NOT editing scripts inside still applies!
+One solution is to have your grid run with Hypergrid 1.5 and 'RestrictInventoryAccess = false'. This will also allow access to the #RLV folder on the hypergrid. OSGrid does this. Alternatively, when stuck with Hypergrid 2.0, only edit attachments when they are in 'My Suitcase'. Either way, the above warning of NOT editing/compiling scripts inside still applies!
 
 ## Non initialized global keys are not NULL_KEY
 They are "" instead (an empty string). Always initialise global keys with NULL_KEY or another valid UUID!
