@@ -4,4 +4,3 @@ Get OsCollar at:
 
 - [ArcadiaShop](https://opensimworld.com/hop/86546) - hop://hg.osgrid.org:80/ArcadiaShop/67/368/35
 
-- Kinky Hub - hop://hg.isthmus.nl:8002/Eternal/206/190/20
