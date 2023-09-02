@@ -4,3 +4,8 @@ Get OsCollar at:
 
 - [ArcadiaShop](https://opensimworld.com/hop/86546) - hop://hg.osgrid.org:80/ArcadiaShop/67/368/35
 
+The project is now quite mature and feature complete.
+
+There are still bugs in vanilla OpenSim that can affect users of OsCollars. For instance, walking leashed will not go well on ramps/stairs/hills causing the avi to appear to be falling or flying. Another is when hypergrid teleporting, all worn scripts stop working; and on return to the home grid they have reset and lost all memory.
+
+Since the main OS project doesn't address these bugs, I started my own fork of Opensim which fixes these and other bugs, and comes with some extra features. See [opensim-lickx](https://github.com/lickx/opensim-lickx) for more info.
