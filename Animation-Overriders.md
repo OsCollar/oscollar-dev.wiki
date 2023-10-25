@@ -1,3 +1,5 @@
+![AO Comparison](https://raw.githubusercontent.com/lickx/oscollar-dev/master/doc/AO_comparison.png)
+
 ## OSCollar AO
 OsCollar AO supports loading ZHAO notecards. It features a device button for easily accessing your collar menu, and a button for ground-sitting anywhere. It fully supports auto suspend-resume (OpenCollar and Lockguard protocols).
 
