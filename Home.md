@@ -3,7 +3,7 @@
 Get OsCollar at:
 
 - [ArcadiaShop](https://opensimworld.com/hop/86546) - hop://hg.osgrid.org:80/ArcadiaShop/67/368/35
-- Kinky Hub - hop://hg.tamai.nl:80/Eternal
+- [Kinky Hub](https://slurl.tamai.nl/Eternal/201/191/21) - hop://hg.tamai.nl:80/Eternal/201/191/21
 
 The project is now quite mature and feature complete.
 
