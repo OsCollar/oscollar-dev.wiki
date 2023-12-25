@@ -14,7 +14,7 @@ nocolor~nohide~noshiny~hidden~glow~0.2
 - alpha~f - used for restoring the prim when unhiding the collar. f is a float (0.0=invisible - 1.0=solid)
 
 ## Leashpoint prim
-- leashpoint - the leash particles will go from a collar prim with 'leashpoint' to a leashholder
+- leashpoint - the leash particles will be rendered from a collar prim with the description 'leashpoint' to a owners' leashholder
 
 ## Authorizer prim (oc_auth)
 - LED - starting the prim description with LED will lit the prim up and glow when communicating. This needs to be the first keyword in the prim description.
