@@ -1,6 +1,6 @@
 # RLV->Outfits allow owners to redress the avatar.
-In RLV->Outfits are all your outfits, each in their own folder.
-In RLV->Core you can keep things that you always want to wear with any outfit.
+In '#RLV/outfits' are all your outfits, each in their own folder.
+In '#RLV/core' you can keep things that you always want to wear with any outfit.
 So a basic setup looks like:
 ```
 #RLV/
@@ -25,6 +25,10 @@ When changing an outfit to "My Outfit", the OSCollar AO is instructed to look fo
 
 # RLV->Undress app (advanced users)
 This allows an owner to strip a clothing by means of SmartStrip. It requires you to subfolder each outfit, along with wearables (which may also be invisible).
+
+The name wearable might sound confusing but is the official terminology, it means 'system clothes', or what some people call nowadays 'BoM clothes'. Wearables can be textured, or transparent/invisible.
+
+With mesh clothes, we can put an invisible wearable in the same folder. For example, an invisible 'Shirt' wearable combined with a mesh croptop. When the wearable shirt is stripped by a RLV command, the mesh croptop along with anything else in the folder of the shirt wearable will automatically be stripped as well.
 
 A setup might look like:
 ```
