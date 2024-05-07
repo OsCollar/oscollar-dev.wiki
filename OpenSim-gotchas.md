@@ -1,10 +1,15 @@
-## Never edit/compile worn scripts when on the hypergrid
-We're speaking of scripts in attachments here. Either do that in your home grid, OR rez the object out and *then* edit/compile the script(s) inside. If you don't do this, then next session when you open the script, it will say asset not found!
+## Never edit/compile worn scripts in attachments when on the hypergrid
+Either do that in your home grid, OR rez the object out and *then* edit/compile the script(s) inside. If you don't do this, the script asset will be missing!
 
 ## Never modify an attachment when on the hypergrid
-The changes made won't stick when you relog, and will revert to the state before you started changing stuff. This also goes for object inventory!
+The changes made won't stick when:
+- You log out while on the HG
+- You re-attach the attachment while on the HG
+- You detach, then give away or rez the attachment while on the HG.
 
-One solution is to have your grid run with Hypergrid 1.5 and 'RestrictInventoryAccess = false'. This will also allow access to the #RLV folder on the hypergrid. OSGrid does this. Alternatively, when stuck with Hypergrid 2.0, only edit attachments when they are in 'My Suitcase'. Either way, the above warning of NOT editing/compiling scripts inside still applies!
+It will revert back to the state before you started changing it. This also goes for inventory inside the object! Always rez out on the floor before starting to modifications. Then take it back to inventory and then you can wear it.
+
+If you did edit something worn while on the HG, make sure to afterwards teleport to your home grid. Then re-attach, relog, or log out cleanly for the changes to stick.
 
 ## Non initialized global keys are not NULL_KEY
 They are "" instead (an empty string). Always initialise global keys with NULL_KEY or another valid UUID!
