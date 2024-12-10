@@ -1,10 +1,5 @@
 [The source code is licensed GNU GPL 2](https://github.com/lickx/oscollar-dev/raw/master/LICENSE)
 
-Get OsCollar at:
-
-- ArcadiaShop - On hiatus until further notice
-- Kinky Hub - hg.tamai.nl:80:Eternal (northeast corner)
-
 The project is now quite mature and feature complete.
 
 There are still bugs in vanilla OpenSim that can affect users of OsCollars. For instance, walking leashed will not go well on ramps/stairs/hills causing the avi to appear to be falling or flying. Another is when hypergrid teleporting, all worn scripts stop working; and on return to the home grid they have reset and lost all memory.
