@@ -85,3 +85,28 @@ Height to add to the avatar | Shoe modifier
 **0.07** | Platform 100%
 
 _If you have a layer show that's platform and heel at 100% add 0.08 + 0.07._
+
+## Xengine can choke on not using brackets
+Example:
+```
+if (a)
+    DoSomething();
+else
+    if (b)
+        DoThis();   // xengine will choke around here
+    else
+        DoThat();
+```
+Use brackets explicitly even if it encloses just one line:
+```
+if (a) {
+    DoSomething();
+} else {
+    if (b) {
+        DoThis();
+    } else {
+        DoThat();
+    }
+}
+```
+In YEngine this is no longer a problem anymore
