@@ -11,3 +11,5 @@ OsCollar is compatible with Marine's RLV as well as Catnip's RLVa. For testing w
 - RLVa: Firestorm
 
 Should you find an incompatibility, please file an issue on this repo.
+
+Hypergrid location: hg.tamai.nl:80/Eternal/207/193/21
