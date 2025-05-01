@@ -1,3 +1,5 @@
+**Note: This page needs to be reworked. Most of the incompatibilities relate to the XEngine script engine which has been purged and replaced with YEngine since OpenSim 0.9.3. Of course there's no harm in using all these workarounds for maximum compatibility for both script engines.**
+
 ## Never edit/compile worn scripts in attachments when on the hypergrid
 Either do that in your home grid, OR rez the object out and *then* edit/compile the script(s) inside. If you don't do this, the script asset will be missing!
 
