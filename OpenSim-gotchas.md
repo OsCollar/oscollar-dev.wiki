@@ -13,8 +13,8 @@ It will revert back to the state before you started changing it. This also goes 
 
 If you did edit something worn while on the HG, make sure to afterwards teleport to your home grid. Then re-attach, relog, or log out cleanly for the changes to stick.
 
-## Non initialized global keys are not NULL_KEY
-They are "" instead (an empty string). Always initialise global keys with NULL_KEY or another valid UUID!
+## Non initialized keys are not NULL_KEY
+They are "" instead (an empty string). Always initialise keys with NULL_KEY or another valid UUID!
 
 ## Vector not <0,0,0>
 SecondLife: if (vMyVector)  
