@@ -1,6 +1,6 @@
 Changes since the last release in 2023:
 
-* <TODO>
+* (TODO)
 
 Changes since the last release in 2018:
 
