@@ -1,3 +1,7 @@
+Changes since the last release in 2023:
+
+* <TODO>
+
 Changes since the last release in 2018:
 
 * Authoriser stores stuff (owner, trusted etc) to the linkset, not notecard
