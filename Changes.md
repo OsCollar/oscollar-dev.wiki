@@ -1,8 +1,19 @@
-Changes since the last release in 2023:
+2025.05 - Changes since september 2023:
 
-* (TODO)
+* Device: Re-apply rlv restrictions on login
+* Device: Settings now store in linksetdata instead of as texturedata, with fallback to/from a backup notecard (depends OpenSim 0.9.3.1)
+* Device: Delete old settings notecard before saving new one
+* Device: Do away with LED code
+* Device and AO: Total rework of heel (shoes) calculation (depends OpenSim 0.9.3.1)
+* Device: Posing through the prefix command is case sensitive again for performance
+* Device: On runaway, attempt to rewrite the settings card without owners or else remove it (after giving a copy of the card to the wearer)
+* Device: Script engine info is replaced by simulator info since only YEngine is supported in OpenSim 0.9.3 onwards
+* AO: Store on/off state for when relogging
+* AO: Optimize rlv detection
+* Use yyyy.mm for version from now on instead of yyyy.mm.dd
+* Various memory savings and changes on recovery from state loss
 
-Changes since the last release in 2018:
+2023.09.06 - Changes since 2018:
 
 * Authoriser stores stuff (owner, trusted etc) to the linkset, not notecard
 * Heelsize (if worn) is taken into account with animation offsets (AO+collar)
