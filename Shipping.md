@@ -24,8 +24,8 @@
   - Zhao-OsCollar Link script?
 
 - Deprecated in the updater:
-  - .help (notecard, replaced by 'OsCollar Help')
-  - .license (notecard, replaced by 'OsCollar License')
+  - 'OsCollar Help' (notecard, replaced by '.help')
+  - 'OsCollar License' (notecard, replaced by '.license')
   - oc_lock (script, replaced by oc_sys)
   - oc_root (script, replaced by oc_sys)
   - oc_stealth (script, replaced by oc_sys)
@@ -35,7 +35,7 @@
 
 ## AO
 - If there is an invisible button named 'settings', this needs to be unlinked and removed since 2022.12.16. These settings are now stored on the rootprim description.
-- A 5th button needs to be linked named 'device' for device access (collar menu)
+- An optional 5th button can be linked named 'device' for quick device access (collar menu)
 - Include these inventory items (For end users, the updater will handle this):
   - sound_lock (sound)
   - sound_unlock (sound)
