@@ -13,3 +13,8 @@ OsCollar is compatible with Marine's RLV as well as Catnip's RLVa. For testing w
 Should you find an incompatibility, please file an issue on this repo.
 
 Get it inworld at Kinky Hub, hop:///hg.tamai.nl:80/Eternal/206/190/20
+
+Besides all the SL people from the original OpenCollar, the following OpenSim contributors made OsCollar possible:
+- Lotek Ixtar
+- Typhaine Artez
+- Aaack Aardvark
