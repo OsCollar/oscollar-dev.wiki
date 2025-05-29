@@ -12,9 +12,11 @@ OsCollar is compatible with Marine's RLV as well as Catnip's RLVa. For testing w
 
 Should you find an incompatibility, please file an issue on this repo.
 
-Get it inworld at Kinky Hub, hop:///hg.tamai.nl:80/Eternal/206/190/20
+Sadly Arcadia is gone. The official place to get OsCollar is now at Kinky Hub, hop:///hg.tamai.nl:80/Eternal/206/190/20
+Never trust other shops, they may have altered the collar to have preset Owners on the devices (yes this actually happened!)
 
-Besides all the SL people from the original OpenCollar, the following OpenSim contributors made OsCollar possible:
+Besides all the SL people from the original OpenCollar, the following OpenSim contributors made OsCollar possible (alphabetically):
+- Aaack Aardvark
 - Lotek Ixtar
 - Typhaine Artez
-- Aaack Aardvark
+
