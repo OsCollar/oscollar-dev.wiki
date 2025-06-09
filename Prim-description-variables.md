@@ -16,12 +16,3 @@ nocolor~nohide~noshiny~hidden~glow~0.2
 ## Leashpoint prim
 - leashpoint - the leash particles will be rendered from a collar prim with the description 'leashpoint' to a owners' leashholder
 
-## Authorizer prim (oc_auth)
-- LED - starting the prim description with LED will lit the prim up and glow when communicating. This needs to be the first keyword in the prim description.
-
-## Dialog prim (oc_dialog)
-- LED - starting the prim description with LED will lit the prim up and glow when communicating. This needs to be the first keyword in the prim description.
-
-## RLV prim (oc_rlvsys)
-- LED - starting the prim description with LED will lit the prim up and glow when communicating. This needs to be the first keyword in the prim description.
-
