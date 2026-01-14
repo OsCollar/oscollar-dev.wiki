@@ -1,3 +1,8 @@
+2025.12 - Changes since 2025.05:
+
+* Device: Normalize heel height
+* AO: Normalize heel height
+
 2025.05 - Changes since september 2023:
 
 * Device: Re-apply rlv restrictions on login
