@@ -1,7 +1,6 @@
 2025.12 - Changes since 2025.05:
 
-* Device: Normalize heel height
-* AO: Normalize heel height
+* AO and Device: Heel height is now calculated accurately (normalization)
 
 2025.05 - Changes since september 2023:
 
