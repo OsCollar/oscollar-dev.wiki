@@ -18,18 +18,9 @@ When the device is rezzed, a pie of 5 slices (cores) will appear above the colla
 * Storage - Storing and loading of settings
 * Animator - This takes care of all animations
 
-Don't worry if you don't see all 5 slices. The "missing" slices are then LEDs that are part of the creators' device design.
 
 Wearing the device will hide the slices again.
 
-## Authorizer prim and blocklist prims
-We store various data in texture uuid and texture offsets. If the object is a prim, it MUST have *some* hollow AND pathcut to make all sides ("materials") writable with a texture. When using a mesh object instead, make sure the mesh has 8 materials.
-
-Owners, temp owners, trusted and group are stored on the authorizer prim, as well as related access settings (vanilla etc).
-
-Any number of 'blocklist' prims can be linked or none at all. Each blocklist can hold 8 blocked people.
-
-The core prims should have 'hidden' in the description unless they are LEDs. This is to cater for a edge case where a collar is made unhidden AND script loss occured (then the unhide function knows to keep those prims hidden).
 
 ## Remote
 After 7.0.3, The pet button prim name changed from 'pet' to 'menu pet'
