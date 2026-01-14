@@ -1,15 +1,15 @@
 **Note: This page needs to be reworked. Most of the incompatibilities relate to the XEngine script engine which has been purged and replaced with YEngine since OpenSim 0.9.3. Of course there's no harm in using all these workarounds for maximum compatibility for both script engines.**
 
-## Never edit/compile worn scripts in attachments when on the hypergrid
-Either do that in your home grid, OR rez the object out and *then* edit/compile the script(s) inside. If you don't do this, the script asset will be missing!
+## Never edit/compile scripts in worn attachments when on the hypergrid
+Either do that in your home grid, OR first rez the object out and *then* edit/compile the script(s) inside. If you don't do this, the script asset will be missing!
 
-## Never modify an attachment when on the hypergrid
+## Never modify an worn attachment when on the hypergrid
 The changes made won't stick when:
 - You log out while on the HG
 - You re-attach the attachment while on the HG
 - You detach, then give away or rez the attachment while on the HG.
 
-It will revert back to the state before you started changing it. This also goes for inventory inside the object! Always rez out on the floor before starting to modifications. Then take it back to inventory and then you can wear it.
+It will revert back to the state before you started changing it. This also goes for inventory inside the object! Always first rez the object out on the floor before starting modifications. Then take it back to inventory and then you can wear it.
 
 If you did edit something worn while on the HG, make sure to afterwards teleport to your home grid. Then re-attach, relog, or log out cleanly for the changes to stick.
 
@@ -77,16 +77,6 @@ When a used OSSL function is not enabled, it can throw a script error and make t
 
 ## CHANGED_OWNER never fires (XEngine only)
 Work around that by checking g_kWearer against llGetOwner()
-
-## Height changes with heel and platform at 100%
-
-Height to add to the avatar | Shoe modifier
-
-**0.08** | Heels 100%
-
-**0.07** | Platform 100%
-
-_If you have a layer show that's platform and heel at 100% add 0.08 + 0.07._
 
 ## Xengine can choke on not using brackets
 Example:
