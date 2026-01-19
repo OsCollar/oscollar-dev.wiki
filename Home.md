@@ -2,13 +2,14 @@
 
 The project is now quite mature and feature complete.
 
-There are still bugs in vanilla OpenSim that can affect users of OsCollars. For instance, walking leashed will not go well on ramps/stairs/hills causing the avi to appear to be falling or flying. Another is when hypergrid teleporting, all worn scripts stop working; and on return to the home grid they have reset and lost all memory.
+There are still bugs in OpenSim that can affect users of OsCollar. For instance, walking leashed will not go well on ramps/stairs/hills causing the avi to appear to be falling or flying. Another is when hypergrid teleporting, all worn scripts stop working; and on return to the home grid they have reset and lost all memory.
 
-Since the main OS project doesn't address these bugs, I started my own fork of Opensim which fixes these and other bugs, and comes with some extra features. See [opensim-lickx](https://github.com/lickx/opensim-lickx/wiki) for more info.
+Since the main OpenSim project doesn't address these bugs, I started my own fork of Opensim which fixes these and other bugs, and comes with some extra features. See [opensim-lickx](https://github.com/lickx/opensim-lickx/wiki) for more info.
 
-OsCollar can be acquired at Kinky Hub, `hg.tamai.nl:80/Oaks Woods/21/124/23`
+OsCollar can be acquired inworld at Kinky Hub:
+`hg.tamai.nl:80/Oaks Woods/21/124/23`
 
-OsCollar is compatible with Marine's RLV as well as Catnip's RLVa. For testing we use:
+Both Marine's RLV as well as Catnip's RLVa are supported. For testing we use:
 - RLV: Cool VL Viewer
 - RLVa: Firestorm
 
