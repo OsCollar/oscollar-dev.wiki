@@ -6,8 +6,10 @@ There are still bugs in OpenSim that can affect users of OsCollar. For instance,
 
 Since the main OpenSim project doesn't address these bugs, I started my own fork of Opensim which fixes these and other bugs, and comes with some extra features. See [opensim-lickx](https://github.com/lickx/opensim-lickx/wiki) for more info.
 
-OsCollar can be acquired inworld at Kinky Hub: 
-`hg.tamai.nl:80/Oaks Woods/21/124/23`
+OsCollar can be acquired inworld at Kinky Hub:
+```
+hg.tamai.nl:80/Oaks Woods/21/124/23
+```
 
 Both Marine's RLV as well as Catnip's RLVa are supported. For testing we use:
 - RLV: Cool VL Viewer
