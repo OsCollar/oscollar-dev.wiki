@@ -9,9 +9,9 @@ OsCollar can be acquired inworld at Kinky Hub:
 hg.tamai.nl:80/Oaks Woods/21/124/23
 ```
 
-Unlike the original OpenCollar, both RLV as well as RLVa are fully supported. For testing we use:
-- RLV: Cool VL Viewer
+Unlike OpenCollar, not only RLVa is supposed but RLV as well. For testing we use:
 - RLVa: Firestorm
+- RLV: Cool VL Viewer
 
 
 Besides all the SL people from the original OpenCollar, the following OpenSim contributors made OsCollar possible (alphabetically):
