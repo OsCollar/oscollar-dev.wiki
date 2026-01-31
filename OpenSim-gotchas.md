@@ -3,7 +3,7 @@
 ## Never edit/compile scripts in worn attachments when on the hypergrid
 Either do that in your home grid, OR first rez the object out and *then* edit/compile the script(s) inside. If you don't do this, the script asset will be missing!
 
-## Never modify an worn attachment when on the hypergrid
+## Never modify a worn attachment when on the hypergrid
 The changes made won't stick when:
 - You log out while on the HG
 - You re-attach the attachment while on the HG
