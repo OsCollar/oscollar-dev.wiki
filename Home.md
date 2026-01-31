@@ -9,7 +9,7 @@ OsCollar can be acquired inworld at Kinky Hub:
 hg.tamai.nl:80/Oaks Woods/21/124/23
 ```
 
-Unlike OpenCollar, not only RLVa is supposed but RLV as well. For testing we use:
+Unlike OpenCollar, not only RLVa is supported but RLV as full support too. For testing we use:
 - RLVa: Firestorm
 - RLV: Cool VL Viewer
 
