@@ -2,7 +2,7 @@
 
 * Device: Hide/unhide function works more rigid and is better able to recover from script resets
 * Device: With the new hide/unhide; glow=x, alpha=x, and hidden are no longer needed in (some) prim descriptions
-* Device: Meshlabel finetune font y position
+* Device: The Meshlabel App now displays the label text prettier (finetune font y position)
 * Device: Correct drama message when detached while locked (by turning off rlv)
 * Remote: Owner's HUD has been renamed back to Remote
 * Legacy Collar: The legacy collar available inworld, I had to rebuild by re-uploading the mesh labels; the old ones where reporting the wrong number of faces due to being uploaded on a very old/buggy OpenSim back in the day. Check [the OpenSim mantis](http://opensimulator.org/mantis/view.php?id=9035) for the fine technical details.
