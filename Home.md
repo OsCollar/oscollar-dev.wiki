@@ -4,7 +4,7 @@ The project is now quite mature and feature complete. Because I lost personal in
 
 There are still bugs in OpenSim itself that can affect users of OsCollar. Since the main OpenSim project doesn't address these bugs, I started [my own fork of Opensim](https://github.com/lickx/opensim-lickx/wiki) which fixes these and other bugs, and comes with some extra features.
 
-OsCollar is a hard fork, not to be confused with any current OpenSim projects that use the name 'OpenCollar'.
+OsCollar is a hard fork, not to be confused with any projects in OpenSim that use the name 'OpenCollar'.
 
 OsCollar can be acquired inworld at Kinky Hub:
 ```
