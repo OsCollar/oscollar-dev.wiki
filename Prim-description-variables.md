@@ -5,7 +5,7 @@ nocolor~nohide~noshiny
 # Collar/device
 
 ## Any prim
-- hidden - prim will always remain invisible (alias for alpha~0.0)
+- ~~hidden~~ - Obsolete since 2026.01, prim will always remain invisible (alias for alpha~0.0)
 - notexture - Makes this prim not available for texturing by the Themes extension
 - nocolor - Makes this prim not colorable by the Themes extension
 - nohide - don't touch this prim's alpha value when hiding/unhiding
