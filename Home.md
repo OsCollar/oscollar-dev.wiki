@@ -6,7 +6,7 @@ There are still bugs in OpenSim itself that can affect users of OsCollar. Since 
 
 OsCollar is a hard fork, not to be confused with any projects in OpenSim that use the name 'OpenCollar'.
 
-OsCollar can be acquired inworld at Kinky Hub:
+OsCollar can be acquired inworld at Kinky Store:
 ```
 hg.tamai.nl:80/Oaks Woods/21/124/23
 ```
