@@ -21,8 +21,7 @@
   - Leash Holder (object)
   - Leash Post (object)
   - Pretty Balloon (object)
-  - Zhao-OsCollar Link script?
-
+ 
 - Deprecated in the updater:
   - 'OsCollar Help' (notecard, replaced by '.help')
   - 'OsCollar License' (notecard, replaced by '.license')
