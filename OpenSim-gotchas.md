@@ -1,4 +1,4 @@
-**Note: This page needs to be reworked. Most of the incompatibilities relate to the XEngine script engine which has been purged and replaced with YEngine since OpenSim 0.9.3. Of course there's no harm in using all these workarounds for maximum compatibility for both script engines.**
+# All script engines
 
 ## Never edit/compile scripts in worn attachments when on the hypergrid
 Either do that in your home grid, OR first rez the object out and *then* edit/compile the script(s) inside. If you don't do this, the script asset will be missing!
@@ -13,9 +13,21 @@ It will revert back to the state before you started changing it. This also goes 
 
 If you did edit something worn while on the HG, make sure to afterwards teleport to your home grid. Then re-attach, relog, or log out cleanly for the changes to stick.
 
-## Non initialized keys are not NULL_KEY
-They are "" instead (an empty string). Always initialise keys with NULL_KEY or another valid UUID!
+## OSSL functions
+There are some interesting ossl functions but most can't be used in attachments because the threatlevel exceeds the default threatlevel of OpenSim (VeryLow).
 
+## Replace a string within a string
+SecondLife: llDumpList2String(llParseStringKeepNulls((sSource = "") + sSource, [sSearch], []), sReplace);  
+OpenSim: [osReplaceString](http://opensimulator.org/wiki/OsReplaceString)(sSource, sSearch, sReplace, -1, 0);  
+Since january 2023 [llReplaceSubString](https://wiki.secondlife.com/wiki/LlReplaceSubString) landed in OpenSim git; use osReplaceString to remain backwards compatible with older versions of OpenSim
+
+## Non initialized keys are not NULL_KEY
+They are "" instead (an empty string). *Always* initialise keys with NULL_KEY or another valid UUID!
+
+## llTarget, at_target(), not_at_target() (fixed in OpenSim >= 0.9.2.1)
+When used in more than one script in the same object, triggers at_target and not_at_target in all scripts that have such events. LSL wiki states this should be limited to the script where the llMoveToTarget is used in. We work around this by explicitly checking for the handle and setting it to 0 when unused. Affects: oc_leash, oc_pet, oc_couples.
+
+# Probably XEngine specific (TODO test on YEngine!):
 ## Vector not <0,0,0>
 SecondLife: if (vMyVector)  
 OpenSim: if (vMyVector != ZERO_VECTOR)  
@@ -28,15 +40,6 @@ OpenSim: if ([osIsUUID](http://opensimulator.org/wiki/OsIsUUID)(sMyString))
 SecondLife: if (kMyKey)  
 OpenSim: if (kMyKey != NULL_KEY)  
 
-## More than one negate expression:
-SecondLife: if (~Expr1 && ~Expr2)  
-OpenSim: if ((~Expr1) && (~Expr2))  
-
-## Replace a string within a string
-SecondLife: llDumpList2String(llParseStringKeepNulls((sSource = "") + sSource, [sSearch], []), sReplace);  
-OpenSim: [osReplaceString](http://opensimulator.org/wiki/OsReplaceString)(sSource, sSearch, sReplace, -1, 0);  
-Since january 2023 [llReplaceSubString](https://wiki.secondlife.com/wiki/LlReplaceSubString) landed in OpenSim git, but we should keep using osReplaceString for the coming time (many grids/sims use old versions of OS)
-
 ## List has elements:
 SecondLife: if (lMyList) or if (lMyList!=[])  
 OpenSim: if (llGetListLength(lMyList) > 0)  
@@ -45,7 +48,17 @@ OpenSim: if (llGetListLength(lMyList) > 0)
 SecondLife: if (lMyList==[])  
 OpenSim: if (llGetListLength(lMyList) == 0)  
 
-## Don't redeclare variables within scope (XEngine):
+## String is not empty:
+SecondLife: if (mystr)  
+OpenSim: if (mystr!="")  
+
+## llMinEventDelay(float delay)
+Either works somewhat at times > 0.5 or doesn't work reliably at all. Best to comment out this function.
+
+# XEngine specific
+Note XEngine can no longer be be used by simulators starting with OpenSim 0.9.3
+
+## Don't redeclare variables within scope:
 ```
 integer i = 3;
 for ( ; ; ) {
@@ -53,32 +66,20 @@ for ( ; ; ) {
 }
 ```
 
-## String is not empty:
-SecondLife: if (mystr)  
-OpenSim: if (mystr!="")  
+## More than one negate expression:
+SecondLife: if (~Expr1 && ~Expr2)  
+OpenSim: if ((~Expr1) && (~Expr2))  
 
-## llTarget, at_target(), not_at_target() (fixed in OpenSim >= 0.9.2.1)
-When used in more than one script in the same object, triggers at_target and not_at_target in all scripts that have such events. LSL wiki states this should be limited to the script where the llMoveToTarget is used in. We work around this by explicitly checking for the handle and setting it to 0 when unused. Affects: oc_leash, oc_pet, oc_couples.
-
-## OSSL functions
-There are some interesting ossl functions but most can't be used in attachments because the threatlevel exceeds the default threatlevel of OpenSim (VeryLow).
-
-## llMinEventDelay(float delay)
-Either works somewhat at times > 0.5 or doesn't work reliably at all. Best to comment out this function.
-
-## llSleep(float delay) (XEngine)
-Will cause a lock on the sim's mainthread, causing lag. Avoid this as much as possible by using the timer instead. 
+## llSleep(float delay)
+Will cause a lock on the sim's main thread, causing lag. Avoid this as much as possible by using the timer instead. 
 
 ## Timers (XEngine)
-Generally timers < 0.5 such as used by llSetTimerEvent() are not reliable. Will be improved once YEngine replaces XEngine in OpenSim, in which the default smallest value can be 0.1
+Timers < 0.5 such as used by llSetTimerEvent() are not reliable.
 
-## OSSL functions can throw a permission error, making the script not run (XEngine only)
-When a used OSSL function is not enabled, it can throw a script error and make the script not run. [With YEngine we can use](http://opensimulator.org/wiki/YEngine) try() {} catch() {} and the script keeps running.
-
-## CHANGED_OWNER never fires (XEngine only)
+## CHANGED_OWNER never fires
 Work around that by checking g_kWearer against llGetOwner()
 
-## Xengine can choke on not using brackets
+## Choking on not using brackets
 Example:
 ```
 if (a)
@@ -101,4 +102,6 @@ if (a) {
     }
 }
 ```
-In YEngine this is no longer a problem anymore
+
+## OSSL functions can throw a permission error, making the script not run (XEngine only)
+When a used OSSL function is not enabled, it can throw a script error and make the script not run. [With YEngine we can use](http://opensimulator.org/wiki/YEngine) try() {} catch() {} and the script keeps running.
