@@ -6,6 +6,8 @@ Most creators choose either copy OR transfer but never both copy AND transfer. I
 
 The scripts inside *must* be at least *modifiable*, since your customers are granted the same rights you have been granted by OsCollar, which includes obtaining and modifying the sourcecode.
 
+OsCollar does not check these perms, it would be pointless since creators are granted the freedom to remove these checks or anything else they don't like.
+
 ## Link order
 - Link 1 - Root prim that holds most scripts. If your collar design is not rigged, it may be used as rootprim. If it is rigged, you'll have to use an invisible prim as rootprim since rigged attachments can not be clicked.
 - Link 2 - Authoriser (oc_auth, sound_bass)
