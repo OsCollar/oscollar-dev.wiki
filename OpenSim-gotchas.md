@@ -82,7 +82,7 @@ Timers < 0.5 such as used by llSetTimerEvent() are not reliable.
 ## CHANGED_OWNER never fires
 Work around that by checking g_kWearer against llGetOwner()
 
-## Choking on not using brackets
+## Choking on not using nested brackets
 Example:
 ```
 if (a)
