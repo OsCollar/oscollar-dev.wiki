@@ -27,6 +27,9 @@ They are "" instead (an empty string). *Always* initialise keys with NULL_KEY or
 ## llTarget, at_target(), not_at_target() (fixed in OpenSim >= 0.9.2.1)
 When used in more than one script in the same object, triggers at_target and not_at_target in all scripts that have such events. LSL wiki states this should be limited to the script where the llMoveToTarget is used in. We work around this by explicitly checking for the handle and setting it to 0 when unused. Affects: oc_leash, oc_pet, oc_couples.
 
+## llSameGroup() fails
+llSameGroup() as used by the authorizer for group based access, fails on unpatched vanilla OpenSim. [Mantis 9052, with patch](http://opensimulator.org/mantis/view.php?id=9052)
+
 # Probably XEngine specific (TODO test on YEngine!):
 ## Vector not <0,0,0>
 SecondLife: if (vMyVector)  
