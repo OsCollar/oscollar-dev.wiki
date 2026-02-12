@@ -5,7 +5,7 @@
 2. Teleport to a region with scripts disabled. Now teleport to a region with scripts enabled. You now lost all your collar settings!
 
 Over the years we tried various solutions to recover this situation:
-1. Offer a 'Save Card' button in the settings menu. This uses [osMakeNotecard()](http://opensimulator.org/wiki/OsMakeNotecard) which many regions do not allow.
+1. Offer a 'Save Card' button in the settings menu. This uses [osMakeNotecard()](http://opensimulator.org/wiki/OsMakeNotecard) which many regions do not allow. If the region still uses the obsolete XEngine, due to the osMakeNotecard being used in a try {} catch (which is YEngine only), the settings script will fail to run entirely.
 2. Store the most important data (owners!) as texture data (uuid, offsets, scale), and the rest in the settings notecard. This made the code needlessly complicated and bloated.
 3. Our current solution is to backup all settings in linkset data. This is only supported from OpenSim 0.9.3 onwards, with a critical bug fixed in OpenSim 0.9.3.1 (which hasn't even been released yet). As a fallback (when linkset data lost its data from teleporting to a region running OpenSim older than 0.9.3) it tries to recover from the settings notecard, which can still be saved manually.
 
