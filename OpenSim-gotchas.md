@@ -1,5 +1,16 @@
 # All script engines
 
+## Scripts can reset in some occasions
+1. Teleport to a hypergrid region that doesn't have a fix for [mantis 8366](http://opensimulator.org/mantis/view.php?id=8366) implemented. All your attached scripts will stop working. Now cross or teleport to another region within that foreign grid. All scripts will have reset. You now lost all your collar settings!
+2. Teleport to a region with scripts disabled. Now teleport to a region with scripts enabled. You now lost all your collar settings!
+
+Over the years we tried various solutions to recover this situation:
+1. Offer a 'Save Card' button in the settings menu. This uses [osMakeNotecard()](http://opensimulator.org/wiki/OsMakeNotecard) which many regions do not allow.
+2. Store the most important data (owners!) as texture data (uuid, offsets, scale), and the rest in the settings notecard. This made the code needlessly complicated and bloated.
+3. Our current solution is to backup all settings in linkset data. This is only supported from OpenSim 0.9.3 onwards, with a critical bug fixed in OpenSim 0.9.3.1 (which hasn't even been released yet). As a fallback (when linkset data lost its data from teleporting to a region running OpenSim older than 0.9.3) it tries to recover from the settings notecard, which can still be saved manually.
+
+But what OpenSim core really needs to do, is fix mantis 8366.
+
 ## Never edit/compile scripts in worn attachments when on the hypergrid
 Either do that in your home grid, OR first rez the object out and *then* edit/compile the script(s) inside. If you don't do this, the script asset will be missing!
 
