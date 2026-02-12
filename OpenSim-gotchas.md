@@ -1,7 +1,7 @@
 # All script engines
 
 ## Scripts can reset in some occasions
-1. Teleport to a hypergrid region that doesn't have a fix for [mantis 8366](http://opensimulator.org/mantis/view.php?id=8366) implemented. All your attached scripts will stop working. Now cross or teleport to another region within that foreign grid. All scripts will have reset. You now lost all your collar settings!
+1. Teleport to a hypergrid region that doesn't have a fix for [mantis 8366](http://opensimulator.org/mantis/view.php?id=8366) implemented. All your attached scripts will stop working. Now teleport home again, or cross/teleport to another region within that foreign grid. All scripts will have reset. You now lost all your collar settings!
 2. Teleport to a region with scripts disabled. Now teleport to a region with scripts enabled. You now lost all your collar settings!
 
 Over the years we tried various solutions to recover this situation:
