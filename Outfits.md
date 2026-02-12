@@ -33,7 +33,7 @@ This allows an owner to strip a clothing by means of SmartStrip. It requires you
 
 The name wearable might sound confusing but is the official terminology, it means 'system clothes', or what some people call nowadays 'BoM clothes'. Wearables can have a regular texture, or the default transparent texture.
 
-With mesh clothes, we can put an invisible wearable in the same folder. For example, an invisible 'Shirt' wearable combined with a mesh croptop. When the wearable shirt is stripped by a RLV command, the mesh croptop along with anything else in the folder of the shirt wearable will automatically be stripped as well.
+With mesh clothes, we can put a transparent wearable in the same folder. For example, a transparent 'Shirt' wearable combined with a mesh croptop. When the wearable shirt is stripped by a RLV command, the mesh croptop along with anything else in the folder of the shirt wearable will automatically be stripped as well.
 
 A setup might look like:
 ```
@@ -43,22 +43,22 @@ A setup might look like:
     Outfitname1/
       Heels/
         Mesh heels (object)
-        Smart shoebase (wearable, invisible)
+        Smart shoebase (wearable, transparent)
       Jacket/
         Mesh jacket (object)
-        Smart jacket (wearable, invisible)
+        Smart jacket (wearable, transparent)
       Skirt/
         Mesh skirt (object)
-        Smart pants (wearable, invisible)
+        Smart pants (wearable, transparent)
       Tanktop/
-        System tanktop (wearable, visible)
+        System tanktop (wearable, textured)
       Underwear/
-        Panties (object)
-        Smart underpants (wearable, invisible)
+        Mesh panties (object)
+        Smart underpants (wearable, transparent)
     Outfitname2/
       etc.
 ```
 
-Now, whenever a type of wearable is stripped through the RLV->Undress menu, everything else in the folder of the wearable is stripped too.
+Now, whenever a type of wearable is stripped through the RLV->Undress menu, everything else in the folder of the wearable is stripped too. Smartstrip was originally invented for wearable ('BoM') clothes that came with sculpted cuffs and collars (to make it look more 3D), but now has a new purpose for fail-safe stripping modern mesh clothes; because with mesh the viewer only sees an object attached and doesn't know whether it's a jacket, skirt, shoes etc.
 
-In summary: mesh clothing or sculpt objects (like sculpted armcuffs) can be stripped by stripping a system wearable (which may be invisible) in the same folder.
+In summary: mesh clothing or sculpt objects (like sculpted sleeve cuffs) can be stripped by stripping a system wearable (which may be transparent) in the same folder.
