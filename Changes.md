@@ -4,6 +4,7 @@
 * Device: With the new hide/unhide; glow=x, alpha=x, and hidden are no longer needed in (some) prim descriptions
 * Device: The Meshlabel App now displays the label text correctly
 * Device: Correct drama message when detached while locked (by turning off rlv)
+* Device: Make switching outfits more failsafe (oc_rlvsuite)
 * Remote: Owner's HUD has been renamed back to Remote
 * Legacy Collar: The legacy collar available inworld had to be rebuild by re-uploading the mesh labels; the old ones where reporting the wrong number of faces due to being uploaded on a very old/buggy OpenSim back in the day. Check [the OpenSim mantis](http://opensimulator.org/mantis/view.php?id=9035) for the fine technical details.
 
