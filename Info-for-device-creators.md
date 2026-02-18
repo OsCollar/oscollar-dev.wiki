@@ -2,7 +2,7 @@
 Most creators choose either copy OR transfer but never both copy AND transfer:
 * You don't want obsolete/bugged versions of your product in eternal circulation
 * You don't want to support users that acquired a modified product or shipped with non-default settings or incorrect permissions (by the redistributor)
-* You don't want redistributors diverting traffic away from your main store
+* You don't want redistributors diverting traffic away from your store or distribution hub/region
 * You want to receive a fair compensation for your product
 
 It is up to you what perms you set on your work, but the collar/device *must* be *modifiable* for three reasons:
