@@ -1,12 +1,18 @@
 ## Permissions
-Most creators choose either copy OR transfer but never both copy AND transfer. It is up to you what perms you set on your collar creation, but the collar *must* be *modifiable* for three reasons:
+Most creators choose either copy OR transfer but never both copy AND transfer:
+* You don't want obsolete/bugged versions of your product in eternal circulation
+* You don't want to support users that acquired a modified product or shipped with non-default settings or incorrect permissions (by the redistributor)
+* You don't want redistributors diverting traffic away from your main store
+* You want to receive a fair compensation for your product
+
+It is up to you what perms you set on your work, but the collar/device *must* be *modifiable* for three reasons:
 1. allow upgrading scripts with an updater
-2. editing and replacing the settings notecard
-3. user must be able to get the source code (scripts)
+2. editing and replacing the .settings notecard
+3. end users must be able to obtain the source code (scripts)
 
 The scripts inside *must* be at least *modifiable*, since your customers are granted the same rights you have been granted by OsCollar, which includes obtaining and modifying the source code.
 
-OsCollar does not check these perms, it would be pointless since creators are granted the freedom to remove these checks or anything else they don't like due to the source code being open.
+OsCollar does not check these perms, it would be pointless since your users are granted the freedom to remove these checks or anything else they don't like due to the source code being open.
 
 ## Link order
 - Link 1 - Root prim that holds most scripts. If your collar design is not rigged, it may be used as rootprim. If it is rigged, you'll have to use an invisible prim as rootprim since rigged attachments can not be clicked.
