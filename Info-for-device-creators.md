@@ -2,11 +2,11 @@
 Most creators choose either copy OR transfer but never both copy AND transfer. It is up to you what perms you set on your collar creation, but the collar *must* be *modifiable* for three reasons:
 1. allow upgrading scripts with an updater
 2. editing and replacing the settings notecard
-3. user must be able to get the sourcecode (scripts)
+3. user must be able to get the source code (scripts)
 
-The scripts inside *must* be at least *modifiable*, since your customers are granted the same rights you have been granted by OsCollar, which includes obtaining and modifying the sourcecode.
+The scripts inside *must* be at least *modifiable*, since your customers are granted the same rights you have been granted by OsCollar, which includes obtaining and modifying the source code.
 
-OsCollar does not check these perms, it would be pointless since creators are granted the freedom to remove these checks or anything else they don't like.
+OsCollar does not check these perms, it would be pointless since creators are granted the freedom to remove these checks or anything else they don't like due to the source code being open.
 
 ## Link order
 - Link 1 - Root prim that holds most scripts. If your collar design is not rigged, it may be used as rootprim. If it is rigged, you'll have to use an invisible prim as rootprim since rigged attachments can not be clicked.
@@ -31,16 +31,12 @@ When the device is rezzed, a pie of 5 slices (cores) will appear above the colla
 
 Wearing the device will hide the slices again.
 
-
-## Remote
-After 7.0.3, The pet button prim name changed from 'pet' to 'menu pet'
-
 ## Meshlabel
 These used to be hardcoded to 6 characters (6 materials) but now can be any size up to 8 per mesh. When combining multiple labels, all labels need to contain the same amount of characters. So 2x8 is fine, but 1x8 and 1x4 will cause issues.
 
 ## Locks
 For simple designs, just use Lock as prim name. For fancier designs use both OpenLock and ClosedLock:  
 *Note these are in the name not description*  
-- Lock - If there is just 1 lock design, use this in the lock prim names  
-- OpenLock - These prims will only be shown when the device is unlocked  
-- ClosedLock - These prims will only be shown when the device is locked  
+* Lock - If there is just 1 lock design, use this in the lock prim names. Prims with this name will show when locked, and be hidden when unlocked.
+* OpenLock - Prims with this name will only be shown when the device is unlocked
+* ClosedLock - Prims with this name will only be shown when the device is locked
