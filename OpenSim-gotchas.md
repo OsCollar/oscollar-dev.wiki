@@ -46,7 +46,7 @@ llSameGroup() as used by the authorizer for group based access, can fail on unpa
 SecondLife: if (vMyVector)  
 OpenSim: if (vMyVector != ZERO_VECTOR)  
 
-## Is a key:
+## Does string contain a key?:
 SecondLife: if ((key)sMyString)  
 OpenSim: if ([osIsUUID](http://opensimulator.org/wiki/OsIsUUID)(sMyString))  
 
@@ -87,7 +87,7 @@ OpenSim: if ((~Expr1) && (~Expr2))
 ## llSleep(float delay)
 Will cause a lock on the sim's main thread, causing lag. Avoid this as much as possible by using the timer instead. 
 
-## Timers (XEngine)
+## Timers
 Timers < 0.5 such as used by llSetTimerEvent() are not reliable.
 
 ## CHANGED_OWNER never fires
