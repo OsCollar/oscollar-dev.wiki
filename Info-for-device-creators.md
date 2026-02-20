@@ -15,15 +15,20 @@ The scripts inside *must* be at least *modifiable*, since your customers are gra
 OsCollar does not check these perms, it would be pointless since your users are granted the freedom to remove these checks or anything else they don't like due to the source code being open.
 
 ## Link order
+These 6 links are the minimum; the root link and the 5 core links:
 - Link 1 - Root prim that holds most scripts. If your collar design is not rigged, it may be used as rootprim. If it is rigged, you'll have to use an invisible prim as rootprim since rigged attachments can not be clicked.
 - Link 2 - Authoriser (oc_auth, sound_bass)
 - Link 3 - Dialog (oc_dialog)
 - Link 4 - RLV (oc_rlvsys)
 - Link 5 - Settings (oc_settings, .settings)
-- Link 6 - Animator (oc_anim, oc_pet, animations)  
-These 6 links are the minimum: the root link and the 5 core links. Additionally you can add:
-- floattext prim (invisible, no inventory, used by oc_titler)
-- leashpoint prim (invisible, no inventory, used by oc_particle, needs 'leashpoint' in the description). This is where the leash particles are drawn to.
+- Link 6 - Animator (oc_anim, oc_pet OR oc_couples, animations)  
+
+Optionally you can add:
+- Floattext link (invisible, no inventory, used by oc_titler)
+- Leashpoint link (invisible, no inventory, used by oc_particle, needs 'leashpoint' in the description). This is where the leash particles are drawn to. If missing, will draw leash to the rootprim.
+- Basic lock with link name 'Lock'
+- Advanced lock with link names 'ClosedLock' and 'OpenLock'
+
 
 ## Rez it out!
 When the device is rezzed, a pie of 5 slices (cores) will appear above the collar representing the core links:
