@@ -1,7 +1,7 @@
 ## Permissions
 Most creators choose either copy OR transfer but never both copy AND transfer:
 * You don't want obsolete/bugged versions of your product in eternal circulation
-* You don't want to support devices that has been tampered with by a 3rd party (the redistributor)
+* You don't want to support products that have been tampered with by a 3rd party (the redistributor)
 * You don't want redistributors diverting traffic away from your store or distribution hub/region
 * You want to receive a fair compensation for your product
 
