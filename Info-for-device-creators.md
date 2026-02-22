@@ -12,7 +12,7 @@ It is up to you what perms you set on your work, but the collar/device *must* be
 
 The GPL license states that if your product uses this code, your users are legally entitled to the source code, including any changes that you made. The best way to do this is making the scripts inside the product at least *modifiable*. Instead of this, you may also offer other methods to obtain the code such as linking to an online zipfile or git repository. Even printing the code out on paper or carving it in a clay tablet, to send it through snail mail is fully GPL compliant; and yes you may ask a modest S/H fee for that.
 
-OsCollar does not check script perms, it would be pointless since users are granted the freedom to remove such checks or anything else they don't like due to the source code being open.
+OsCollar does not check script perms, it would be pointless since users are granted the freedom to remove such checks or anything else they don't like due to the source code being open. The GPL makes no amends on what item permissions should be in cartoon worlds such as OpenSim.
 
 ## Link order
 These 6 links are the minimum; the root link and the 5 core links:
