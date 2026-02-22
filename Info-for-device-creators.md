@@ -19,6 +19,7 @@ Please see res/creatorkit for a sample collar that can be imported via the OpenS
 ```
 load iar Firstname Lastname / yourpassword creatorkit.iar
 ```
+You can use the sample collar as a base for your own product.
 
 These 6 links are the minimum; the root link and the 5 core links:
 - Link 1 - Root prim that holds most scripts. If your collar design is not rigged, it may be used as rootprim. If it is rigged, you'll have to use an invisible prim as rootprim since rigged attachments can not be clicked.
