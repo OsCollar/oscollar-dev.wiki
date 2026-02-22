@@ -62,3 +62,5 @@ A setup might look like:
 Now, whenever a type of wearable is stripped through the RLV->Undress menu, everything else in the folder of the wearable is stripped too. Smartstrip was originally invented for wearable ('BoM') clothes that came with sculpted cuffs and collars (to make it look more 3D), but now has a new purpose for fail-safe stripping modern mesh clothes; because with mesh the viewer only sees an object attached and doesn't know whether it's a jacket, skirt, shoes etc.
 
 In summary: mesh clothing or sculpt objects (like sculpted sleeve cuffs) can be stripped by stripping a system wearable (which may be transparent) in the same folder.
+
+These 8 wearable-types are smart-strippable through the OsCollar Undress App: jacket, shirt, undershirt, pants, underpants, socks, gloves, shoes. That may not seem much, but in practise this is more than enough. JasX, which is a popular SL stripfight game, only uses 5 areas for stripping (head, torso, arms, crotch, boots), and that is enough too for most players. Fun fact: you can use the JasX outfit system and also easily make those areas smart-strippable by regular RLV calls by adding (invisible) wearables.
