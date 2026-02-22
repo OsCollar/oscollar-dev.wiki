@@ -15,6 +15,11 @@ The GPL license states that if your product uses this code, your users are legal
 OsCollar does not check script perms, it would be pointless since users are granted the freedom to remove such checks or anything else they don't like due to the source code being open. The GPL makes no amends on what item permissions should be in cartoon worlds such as OpenSim.
 
 ## Link order
+Please see res/creatorkit for a sample collar that can be imported via the OpenSim console:
+```
+load iar Firstname Lastname / yourpassword creatorkit.iar
+```
+
 These 6 links are the minimum; the root link and the 5 core links:
 - Link 1 - Root prim that holds most scripts. If your collar design is not rigged, it may be used as rootprim. If it is rigged, you'll have to use an invisible prim as rootprim since rigged attachments can not be clicked.
 - Link 2 - Authoriser (oc_auth, sound_bass)
