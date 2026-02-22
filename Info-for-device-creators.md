@@ -14,39 +14,27 @@ The GPL license states that if your product uses this code, your users are legal
 
 OsCollar does not check script perms, it would be pointless since users are granted the freedom to remove such checks or anything else they don't like due to the source code being open. The GPL makes no amends on what item permissions should be in cartoon worlds such as OpenSim.
 
-## Link order
+## Creator kit
 Please see res/creatorkit for a sample collar that can be imported via the OpenSim console:
 ```
 load iar Firstname Lastname / yourpassword creatorkit.iar
 ```
 You can use the sample collar as a base for your own product.
 
-These 6 links are the minimum; the root link and the 5 core links:
+## Link order
+When the device is rezzed, a pie of 5 slices (cores) will appear above the collar representing the core links. Wearing the device will hide the slices again. The root prim and the 5 core links are the minimum required:
 - Link 1 - Root prim that holds most scripts. If your collar design is not rigged, it may be used as rootprim. If it is rigged, you'll have to use an invisible prim as rootprim since rigged attachments can not be clicked.
-- Link 2 - Authoriser (oc_auth, sound_bass)
-- Link 3 - Dialog (oc_dialog)
-- Link 4 - RLV (oc_rlvsys)
-- Link 5 - Settings (oc_settings, .settings)
-- Link 6 - Animator (oc_anim, oc_pet OR oc_couples, animations)  
+- Link 2 - Authoriser; Manages authorised and blocked people (oc_auth, sound_bass)
+- Link 3 - Dialog; Any popup dialogs are handled by this core (oc_dialog)
+- Link 4 - RLV; Handles all the RLV magic (oc_rlvsys)
+- Link 5 - Settings; Storing and loading of settings (oc_settings, .settings)
+- Link 6 - Animator; This takes care of all animations (oc_anim, oc_pet OR oc_couples, animations)  
 
 Optionally you can add:
 - Floattext link (invisible, no inventory, used by oc_titler)
 - Leashpoint link (invisible, no inventory, used by oc_particle, needs 'leashpoint' in the description). This is where the leash particles are drawn to. If missing, will draw leash to the rootprim.
 - Basic lock with link name 'Lock'
 - Advanced lock with link names 'ClosedLock' and 'OpenLock'
-
-
-## Rez it out!
-When the device is rezzed, a pie of 5 slices (cores) will appear above the collar representing the core links:
-
-* Authoriser - Manages authorised and blocked people
-* Dialog - Any dialogs are presented by this core
-* RLV - Handles all the RLV magic
-* Storage - Storing and loading of settings
-* Animator - This takes care of all animations
-
-
-Wearing the device will hide the slices again.
 
 ## Meshlabel
 These used to be hardcoded to 6 characters (6 materials) but now can be any size up to 8 per mesh. When combining multiple labels, all labels need to contain the same amount of characters. So 2x8 is fine, but 1x8 and 1x4 will cause issues.
