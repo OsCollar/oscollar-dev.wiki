@@ -31,14 +31,15 @@ When the device is rezzed, a pie of 5 slices (cores) will appear above the colla
 - Link 5 - Settings; Storing and loading of settings (oc_settings, .settings)
 - Link 6 - Animator; This takes care of all animations (oc_anim, oc_pet OR oc_couples, animations)  
 
-Optionally you can add:
-- Floattext link (invisible, no inventory, used by oc_titler)
+Common options you can add:
+- Floattext link (invisible, no inventory, used by the Titler App)
 - Leashpoint link (invisible, no inventory, used by oc_particle, needs 'leashpoint' in the description). This is where the leash particles are drawn to. If missing, will draw leash to the rootprim.
-- Basic lock with link name 'Lock'
-- Advanced lock with link names 'ClosedLock' and 'OpenLock'
+- Bell link (used by the Bell App) - May be one or more prims
+- Basic lock with link name 'Lock' - One or more prims
+- Advanced lock with link names 'ClosedLock' and 'OpenLock' - One or more prims each
 
 ## Meshlabel
-These used to be hardcoded to 6 characters (6 materials) but now can be any size up to 8 per mesh. When combining multiple labels, all labels need to contain the same amount of characters. So 2x8 is fine, but 1x8 and 1x4 will cause issues.
+This is a mesh grid of up to 8 characters (materials) per mesh that the Label App can show a name on or any text. More than one mesh can be used for larger texts; take note with multiple labels, all labels need to contain the same amount of characters. So 2x8 is fine, but 1x8 combined with 1x4 will cause issues.
 
 ## Locks
 For simple designs, just use Lock as prim name. For fancier designs use both OpenLock and ClosedLock:  
