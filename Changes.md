@@ -7,6 +7,7 @@
 * Device: Make switching outfits more failsafe (oc_rlvsuite)
 * Remote: Owner's HUD has been renamed back to Remote
 * Legacy Collar: The legacy collar available inworld had to be rebuild by re-uploading the mesh labels; the old ones where reporting the wrong number of faces due to being uploaded on a very old/buggy OpenSim back in the day. Check [the OpenSim mantis](http://opensimulator.org/mantis/view.php?id=9035) for the fine technical details.
+* Creatorkit: A sample collar is now provided in the form of an inventory archive
 
 2025.12 - Changes since 2025.05:
 
