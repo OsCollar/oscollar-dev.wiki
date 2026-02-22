@@ -10,7 +10,7 @@ It is up to you what perms you set on your work, but the collar/device *must* be
 2. editing and replacing the .settings notecard
 3. end users must be able to obtain the source code (scripts)
 
-The scripts inside *must* be at least *modifiable*, since your customers are granted the same rights you have been granted by OsCollar, which includes obtaining and modifying the source code.
+The GPL license states that if your product uses this code, your users are legally entitled to the source code, including any changes have you made. The best to way to this is making the scripts inside the product *modifiable*. Instead of this, you may also offer other methods to obtain the code such as linking to an online zipfile or git repository. Even printing the code out on paper (or even carving it in a clay tablet), to send it through snail mail is fully GPL compliant; and yes you can ask for a modest S/H fee.
 
 OsCollar does not check these perms, it would be pointless since your users are granted the freedom to remove these checks or anything else they don't like due to the source code being open.
 
