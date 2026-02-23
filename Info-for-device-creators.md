@@ -4,14 +4,13 @@ Most creators choose either copy OR transfer but never both copy AND transfer:
 * You don't want to give support on products that have been tampered with by a 3rd party (the redistributor)
 * You don't want redistributors diverting traffic away from your store or distribution hub/region
 * You want to receive a fair compensation for your product
-* You don't want assets made in your name to be recycled by malicious actors, for example in self-replicating object spam attacks
 
 It is up to you what perms you set on your work, but the collar/device *must* be *modifiable* for three reasons:
-1. allow upgrading scripts with an updater
+1. allow upgrading scripts with the updater
 2. editing and replacing the .settings notecard
-3. end users must be able to obtain the source code (scripts)
+3. to make it easy for end users to obtain the source code (scripts)
 
-The GPL license states that if your product uses this code, your users are legally entitled to the source code, including any changes that you made. The best way to do this is making the scripts inside the product at least *modifiable*. Instead of this, you may also offer other methods to obtain the code such as linking to an online zipfile or git repository. Even printing the code out on paper or carving it in a clay tablet, to send it through snail mail is fully GPL compliant; and yes you may ask a modest S/H fee for that.
+The GPL license states that if your product uses this code, your customers are legally entitled to a copy of the source code, including any changes that you made. The best/easiest way to do this is making the scripts *modifiable*. Other alternatives are linking to an online zipfile or git repository. Even sending a printed hard copy by snail mail is fully GPL compliant; and yes you may ask a modest S/H fee for that.
 
 OsCollar does not check script perms, it would be pointless since users are granted the freedom to remove such checks or anything else they don't like due to the source code being open. The GPL makes no amends on what item permissions should be in cartoon worlds such as OpenSim.
 
