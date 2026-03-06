@@ -1,5 +1,9 @@
-2026.02 - Changes since 2025.12:
+# 2026.03.06 - Changes since 2026.02
+* Device: Make allowattach and smartstrip options work in Relay menu
+* Device: Safewording (RLV) no longer shows error 'invalid key passed to llInstantMessage'
+* Device: Change version check to new git location
 
+# 2026.02 - Changes since 2025.12
 * Device: Hide/unhide function works more rigid and is better able to recover from script resets
 * Device: With the new hide/unhide; glow=x, alpha=x, and hidden are no longer needed in (some) prim descriptions
 * Device: The Meshlabel App now displays the label text correctly
@@ -9,12 +13,10 @@
 * Legacy Collar: The legacy collar available inworld had to be rebuild by re-uploading the mesh labels; the old ones where reporting the wrong number of faces due to being uploaded on a very old/buggy OpenSim back in the day. Check [the OpenSim mantis](http://opensimulator.org/mantis/view.php?id=9035) for the fine technical details.
 * Creatorkit: A sample collar is now provided in the form of an inventory archive
 
-2025.12 - Changes since 2025.05:
-
+# 2025.12 - Changes since 2025.05
 * AO and Device: Heel height is now calculated accurately (normalization)
 
-2025.05 - Changes since september 2023:
-
+# 2025.05 - Changes since september 2023
 * Device: Re-apply rlv restrictions on login
 * Device: Settings now store in linksetdata instead of as texturedata, with fallback to/from a backup notecard (depends OpenSim 0.9.3.1)
 * Device: Delete old settings notecard before saving new one
@@ -28,8 +30,7 @@
 * Use yyyy.mm for version from now on instead of yyyy.mm.dd
 * Various memory savings and changes on recovery from state loss
 
-2023.09.06 - Changes since 2018:
-
+# 2023.09.06 - Changes since 2018
 * Authoriser stores stuff (owner, trusted etc) to the linkset, not notecard
 * Heelsize (if worn) is taken into account with animation offsets (AO+collar)
 * Nearly all artwork assets have been replaced with new originals
