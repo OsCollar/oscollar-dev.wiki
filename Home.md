@@ -2,7 +2,7 @@
 
 The project is now quite mature and feature complete. Because I lost personal interest, it is in maintenance mode: only bugs will be fixed, unless I get pull requests for new features.
 
-There are still bugs in OpenSim itself that can affect users of OsCollar. Since the main OpenSim project doesn't address these bugs, I maintain [a fork of Opensim](https://git.lotix.org/lotek/opensim) which fixes these and other bugs, and comes with some extra features.
+There are still bugs in OpenSim itself that can affect users of OsCollar. Since the main OpenSim project doesn't address these bugs, I maintain [a fork of Opensim](https://github.com/lickx/opensim) which fixes these and other bugs, and comes with some extra features.
 
 OsCollar is a hard fork that branched off OpenCollar somewhere around version 6; from then on OsCollar walked its own path. It is not to be confused with other collar projects in OpenSim.
 
