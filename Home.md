@@ -18,6 +18,6 @@ Unlike OpenCollar, not only RLVa is supported but RLV has full support too. For 
 
 Besides all the SL people from the original OpenCollar, the following OpenSim contributors made OsCollar possible (alphabetically):
 - Aaack Aardvark
-- Lotek Ixtar
+- Okie Meow
 - Typhaine Artez
 
