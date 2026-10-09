@@ -27,6 +27,8 @@ If you did edit something worn while on the HG, make sure to afterwards teleport
 ## OSSL functions
 There are some interesting ossl functions but most can't be used in attachments because the threatlevel exceeds the default threatlevel of OpenSim (VeryLow).
 
+For the oc_label and oc_meshlabel app we can't use osDrawText, because [dynamic textures](http://opensimulator.org/wiki/Category:OSSL_Functions#Prim_Drawing_.2F_Dynamic_Texture) are stored in the simulator's cache, not as grid assets. Whenever you cross or teleport to another region those textures (the labeltext) are not visible to onlookers. (the wearer can only still see them cos their viewer has them cached).
+
 ## Replace a string within a string
 SecondLife: llDumpList2String(llParseStringKeepNulls((sSource = "") + sSource, [sSearch], []), sReplace);  
 OpenSim: [osReplaceString](http://opensimulator.org/wiki/OsReplaceString)(sSource, sSearch, sReplace, -1, 0);  
