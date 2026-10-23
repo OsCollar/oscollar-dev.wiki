@@ -1,3 +1,7 @@
+# 2026.10.23 - Changes since 2026.03.06
+* Device: Disable access to #RLV folder while on the hypergrid (due to Suitcase)
+* Bell app: Fix bell only rings once when moving after login
+
 # 2026.03.06 - Changes since 2026.02
 * Device: Make allowattach and smartstrip options work in Relay menu
 * Device: Safewording (RLV) no longer shows error 'invalid key passed to llInstantMessage'
