@@ -8,7 +8,7 @@ OsCollar is a hard fork that branched off OpenCollar somewhere around version 6;
 
 OsCollar can be acquired inworld at Kinky Store:
 ```
-hg.tamai.nl:80/Oaks Woods/21/124/23
+hg.tamai.nl:80/Tamai/207/196/21
 ```
 
 Unlike OpenCollar, not only RLVa is supported but RLV has full support too. For testing we use:
