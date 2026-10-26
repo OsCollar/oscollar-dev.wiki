@@ -1,4 +1,4 @@
-[The source code is licensed GNU GPL 2](https://github.com/lickx/oscollar-dev/raw/master/LICENSE)
+[The source code is licensed GNU GPL 2](https://github.com/OsCollar/oscollar-dev/raw/master/LICENSE)
 
 The project is now quite mature and feature complete. Because I lost personal interest, it is in maintenance mode: only bugs will be fixed, unless I get pull requests for new features.
 
@@ -16,8 +16,8 @@ Unlike OpenCollar, not only RLVa is supported but RLV has full support too. For 
 - RLV: Cool VL Viewer
 
 
-Besides all the SL people from the original OpenCollar, the following OpenSim contributors made OsCollar possible (alphabetically):
+Contributors:
 - Aaack Aardvark
-- Okie Meow
+- Okie Meow (lickx)
 - Typhaine Artez
 
