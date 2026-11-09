@@ -1,3 +1,8 @@
+# 2026.11.09 - Changes since 2026.10.24
+* Device: Accurate automatic shoe offset calculation with poses (oc_anim)
+* Device: More changes for impossible access to #RLV while on the hypergrid (oc_folders, oc_rlvsuitcase)
+* Undress apps: More changes for impossible access to #RLV while on the hypergrid (oc_undress)
+
 # 2026.10.24 - Changes since 2026.03.06
 * Device: Disable access to #RLV folder while on the hypergrid (due to Suitcase)
 * Bell app: Fix bell only rings once when moving after login
